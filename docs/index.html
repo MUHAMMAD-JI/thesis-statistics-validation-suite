@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thesis Statistics Formulas &amp; APA 7 Quick Reference</title>
+<meta name="description" content="Quick-reference sheet of thesis statistics formulas (Cronbach's alpha, Cochran and Yamane sample size, t tests, ANOVA, correlation, effect sizes, chi-square) with APA 7 reporting templates and a 375-check validation summary.">
+<style>
+:root{--ink:#1c2333;--muted:#5b6475;--line:#dde2ea;--accent:#1f4e8c;--bg:#fbfcfe}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+header{background:var(--accent);color:#fff;padding:40px 20px}
+header .wrap,main{max-width:960px;margin:0 auto}
+header h1{margin:0 0 8px;font-size:2rem}
+header p{margin:0;opacity:.92}
+main{padding:24px 20px 60px}
+nav{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin-bottom:24px}
+nav a{margin-right:14px;white-space:nowrap}
+section{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin-bottom:20px}
+h2{margin-top:0;color:var(--accent)}
+.f{font-family:"Cambria Math","Latin Modern Math",Georgia,serif;font-size:1.08rem;background:#f3f6fb;border-left:4px solid var(--accent);padding:8px 14px;margin:10px 0;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.94rem}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:#f3f6fb}
+td.num,th.num{text-align:right}
+a{color:var(--accent)}
+.muted{color:var(--muted);font-size:.92rem}
+footer{max-width:960px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Thesis Statistics Formulas &amp; APA 7 Quick Reference</h1>
+<p>Formulas, worked benchmark values and APA 7 reporting templates for the analyses most common in theses and dissertations.</p>
+</div></header>
+<main>
+<nav>
+<a href="#reliability">Reliability</a><a href="#sample-size">Sample size</a><a href="#ttests">t tests</a><a href="#anova">ANOVA</a><a href="#correlation">Correlation</a><a href="#effect">Effect sizes</a><a href="#chisq">Chi-square</a><a href="#apa">APA 7 templates</a><a href="#validation">Validation</a><a href="#choose">Choosing a test</a>
+</nav>
+
+<p>This sheet accompanies the open <a href="https://github.com/MUHAMMAD-JI/thesis-statistics-validation-suite">thesis statistics validation suite</a>, which checks calculator output against Python scipy, statsmodels and pingouin. Free browser calculators for every formula below are available at <a href="https://scholarcalc.com">ScholarCalc</a>; the validation method is described on the <a href="https://scholarcalc.com/methodology-accuracy/">methodology and accuracy page</a>.</p>
+
+<section id="reliability">
+<h2>Cronbach's alpha (internal consistency)</h2>
+<div class="f">α = [k / (k − 1)] × [1 − (Σ s<sub>i</sub>²) / s<sub>T</sub>²]</div>
+<p>k = number of items, s<sub>i</sub>² = variance of item i, s<sub>T</sub>² = variance of total scores. Standardized alpha: α<sub>std</sub> = k·r̄ / [1 + (k − 1)·r̄], where r̄ is the mean inter-item correlation.</p>
+<div class="f">Feldt 95% CI: [1 − (1 − α)·F<sub>.975</sub>(df<sub>1</sub>, df<sub>2</sub>),  1 − (1 − α)·F<sub>.025</sub>(df<sub>1</sub>, df<sub>2</sub>)],  with df<sub>1</sub> = n − 1 and df<sub>2</sub> = (n − 1)(k − 1)</div>
+<p>Rule of thumb: ≥ .90 excellent, ≥ .80 good, ≥ .70 acceptable, ≥ .60 questionable.</p>
+<table><tr><th>Benchmark dataset</th><th class="num">n</th><th class="num">k</th><th class="num">α</th><th class="num">Feldt 95% CI</th></tr>
+<tr><td>1</td><td class="num">30</td><td class="num">5</td><td class="num">.764</td><td class="num">[.598, .875]</td></tr>
+<tr><td>2</td><td class="num">50</td><td class="num">8</td><td class="num">.879</td><td class="num">[.822, .924]</td></tr>
+<tr><td>3</td><td class="num">12</td><td class="num">4</td><td class="num">.894</td><td class="num">[.745, .966]</td></tr></table>
+<p class="muted">Reference: pingouin <code>cronbach_alpha</code>; Feldt CI computed from the F distribution. Tool: <a href="https://scholarcalc.com/cronbach-alpha-calculator/">Cronbach's alpha calculator</a>.</p>
+</section>
+
+<section id="sample-size">
+<h2>Sample size for a proportion: Cochran and Yamane</h2>
+<div class="f">Cochran: n<sub>0</sub> = z² · p(1 − p) / e²</div>
+<div class="f">Finite population: n = n<sub>0</sub> / [1 + (n<sub>0</sub> − 1) / N]</div>
+<div class="f">Yamane: n = N / (1 + N·e²)</div>
+<table><tr><th>Inputs</th><th class="num">Cochran n<sub>0</sub></th><th class="num">Cochran finite</th><th class="num">Yamane</th></tr>
+<tr><td>95%, e = .05, p = .5, N = 1,000</td><td class="num">384.15 → 385</td><td class="num">277.73 → 278</td><td class="num">285.71 → 286</td></tr>
+<tr><td>99%, e = .03, p = .3, N = 5,000</td><td class="num">1,548.14 → 1,549</td><td class="num">1,182.30 → 1,183</td><td class="num">909.09 → 910</td></tr>
+<tr><td>90%, e = .10, p = .5, N = 200</td><td class="num">67.64 → 68</td><td class="num">50.73 → 51</td><td class="num">66.67 → 67</td></tr></table>
+<p class="muted">Always round sample sizes up. Yamane assumes 95% confidence and p = .5, so it differs from Cochran when you change the confidence level or expected proportion. Tool: <a href="https://scholarcalc.com/sample-size-calculator/">sample size calculator</a>; guide: <a href="https://scholarcalc.com/guides/sample-size-for-thesis/">sample size for a thesis</a>.</p>
+</section>
+
+<section id="ttests">
+<h2>t tests</h2>
+<h3>Independent samples (Student)</h3>
+<div class="f">s<sub>p</sub>² = [(n<sub>1</sub> − 1)s<sub>1</sub>² + (n<sub>2</sub> − 1)s<sub>2</sub>²] / (n<sub>1</sub> + n<sub>2</sub> − 2)</div>
+<div class="f">t = (M<sub>1</sub> − M<sub>2</sub>) / [s<sub>p</sub> · √(1/n<sub>1</sub> + 1/n<sub>2</sub>)],  df = n<sub>1</sub> + n<sub>2</sub> − 2</div>
+<h3>Independent samples (Welch)</h3>
+<div class="f">t = (M<sub>1</sub> − M<sub>2</sub>) / √(s<sub>1</sub>²/n<sub>1</sub> + s<sub>2</sub>²/n<sub>2</sub>)</div>
+<div class="f">df = (s<sub>1</sub>²/n<sub>1</sub> + s<sub>2</sub>²/n<sub>2</sub>)² / [(s<sub>1</sub>²/n<sub>1</sub>)²/(n<sub>1</sub> − 1) + (s<sub>2</sub>²/n<sub>2</sub>)²/(n<sub>2</sub> − 1)]</div>
+<h3>Paired samples</h3>
+<div class="f">t = d̄ / (s<sub>d</sub> / √n),  df = n − 1,  d<sub>z</sub> = d̄ / s<sub>d</sub></div>
+<table><tr><th>Benchmark</th><th>Result</th></tr>
+<tr><td>Independent t, dataset 1 (n = 20 vs 18)</td><td>M<sub>1</sub> = 46.34 (SD 9.73), M<sub>2</sub> = 51.54 (SD 12.36); t(36) = −1.45, p = .157; Welch t(32.26) = −1.43, p = .163; Levene F = 1.45, p = .236; d = −0.47</td></tr>
+<tr><td>Paired t, dataset 1 (n = 15 pairs)</td><td>M<sub>A</sub> = 68.90 (SD 8.36), M<sub>B</sub> = 71.92 (SD 8.01); t(14) = −2.50, p = .026; d<sub>z</sub> = −0.65</td></tr></table>
+<p class="muted">Tools: <a href="https://scholarcalc.com/independent-t-test-calculator/">independent t test calculator</a>, <a href="https://scholarcalc.com/paired-t-test-calculator/">paired t test calculator</a>.</p>
+</section>
+
+<section id="anova">
+<h2>One-way ANOVA</h2>
+<div class="f">SS<sub>B</sub> = Σ n<sub>j</sub>(M<sub>j</sub> − M)²,  SS<sub>W</sub> = Σ Σ (x<sub>ij</sub> − M<sub>j</sub>)²</div>
+<div class="f">F = [SS<sub>B</sub> / (k − 1)] / [SS<sub>W</sub> / (N − k)]</div>
+<div class="f">η² = SS<sub>B</sub> / (SS<sub>B</sub> + SS<sub>W</sub>),  ω² = [SS<sub>B</sub> − (k − 1)MS<sub>W</sub>] / (SS<sub>B</sub> + SS<sub>W</sub> + MS<sub>W</sub>)</div>
+<table><tr><th>Benchmark</th><th>Result</th></tr>
+<tr><td>Dataset 1 (3 groups, N = 36)</td><td>F(2, 33) = 2.12, p = .136, η² = .114</td></tr>
+<tr><td>Dataset 2 (4 groups, N = 56)</td><td>F(3, 52) = 4.69, p = .006, η² = .213</td></tr>
+<tr><td>Dataset 3 (3 groups, N = 42)</td><td>F(2, 39) = 5.25, p = .010, η² = .212</td></tr></table>
+<p class="muted">Tool: <a href="https://scholarcalc.com/one-way-anova-calculator/">one-way ANOVA calculator</a> (with Tukey HSD post hoc).</p>
+</section>
+
+<section id="correlation">
+<h2>Pearson and Spearman correlation</h2>
+<div class="f">r = Σ(x<sub>i</sub> − x̄)(y<sub>i</sub> − ȳ) / √[Σ(x<sub>i</sub> − x̄)² · Σ(y<sub>i</sub> − ȳ)²]</div>
+<div class="f">t = r · √[(n − 2) / (1 − r²)],  df = n − 2</div>
+<div class="f">Fisher z = ½ · ln[(1 + r)/(1 − r)],  SE = 1/√(n − 3);  95% CI limits back-transformed with tanh</div>
+<p>Spearman's ρ is Pearson's r computed on ranks (average ranks for ties). Its confidence interval uses the Bonett–Wright SE √[(1 + ρ²/2)/(n − 3)].</p>
+<table><tr><th>Benchmark</th><th>Result</th></tr>
+<tr><td>Pearson, dataset 2 (n = 35)</td><td>r(33) = .55, p &lt; .001, 95% CI [.26, .75]</td></tr>
+<tr><td>Spearman, dataset 1 (n = 20)</td><td>ρ = .77, p &lt; .001</td></tr></table>
+<p class="muted">Tools: <a href="https://scholarcalc.com/pearson-correlation-calculator/">Pearson correlation calculator</a>, <a href="https://scholarcalc.com/spearman-correlation-calculator/">Spearman correlation calculator</a>; guide: <a href="https://scholarcalc.com/guides/pearson-vs-spearman/">Pearson vs Spearman</a>.</p>
+</section>
+
+<section id="effect">
+<h2>Effect sizes: Cohen's d and Hedges' g</h2>
+<div class="f">d = (M<sub>1</sub> − M<sub>2</sub>) / s<sub>p</sub></div>
+<div class="f">g = d · [1 − 3 / (4(n<sub>1</sub> + n<sub>2</sub>) − 9)]</div>
+<table><tr><th>Benchmark</th><th class="num">d</th><th class="num">Hedges' g</th></tr>
+<tr><td>M<sub>1</sub> = 5.2, SD<sub>1</sub> = 1.1, n<sub>1</sub> = 30; M<sub>2</sub> = 4.6, SD<sub>2</sub> = 1.3, n<sub>2</sub> = 28</td><td class="num">0.500</td><td class="num">0.493</td></tr>
+<tr><td>M<sub>1</sub> = 100, SD<sub>1</sub> = 15, n<sub>1</sub> = 50; M<sub>2</sub> = 92, SD<sub>2</sub> = 14, n<sub>2</sub> = 45</td><td class="num">0.550</td><td class="num">0.546</td></tr>
+<tr><td>M<sub>1</sub> = 3.1, SD<sub>1</sub> = 0.8, n<sub>1</sub> = 12; M<sub>2</sub> = 3.0, SD<sub>2</sub> = 0.9, n<sub>2</sub> = 15</td><td class="num">0.117</td><td class="num">0.113</td></tr></table>
+<p class="muted">Cohen's benchmarks: 0.2 small, 0.5 medium, 0.8 large. Tool: <a href="https://scholarcalc.com/cohens-d-calculator/">Cohen's d calculator</a>; guide: <a href="https://scholarcalc.com/guides/effect-size-interpretation/">effect size interpretation</a>.</p>
+</section>
+
+<section id="chisq">
+<h2>Chi-square test of independence</h2>
+<div class="f">χ² = Σ (O − E)² / E,  E = (row total × column total) / N,  df = (R − 1)(C − 1)</div>
+<div class="f">Cramér's V = √[χ² / (N · min(R − 1, C − 1))]</div>
+<table><tr><th>Benchmark table</th><th>Result</th></tr>
+<tr><td>[[20, 15], [30, 35]]</td><td>χ²(1, N = 100) = 1.10, p = .295, V = .105</td></tr>
+<tr><td>[[10, 20, 30], [25, 15, 10]]</td><td>χ²(2, N = 110) = 16.37, p &lt; .001, V = .386</td></tr></table>
+<p class="muted">No continuity correction is applied (same as scipy <code>chi2_contingency</code> with <code>correction=False</code>). Tool: <a href="https://scholarcalc.com/chi-square-calculator/">chi-square calculator</a>.</p>
+</section>
+
+<section id="apa">
+<h2>APA 7 reporting templates</h2>
+<p>Report exact p values to three decimals; write <em>p</em> &lt; .001 when smaller. Omit the leading zero for values that cannot exceed 1 (p, r, α).</p>
+<table><tr><th>Analysis</th><th>Template</th></tr>
+<tr><td>Cronbach's alpha</td><td>Internal consistency of the [k]-item scale was [acceptable/good/excellent], α = [.], 95% CI [[.], [.]] (Feldt method), N = [n].</td></tr>
+<tr><td>Independent t test</td><td>An independent-samples t test showed that [group 1] (M = [.], SD = [.]) [differed from / did not differ significantly from] [group 2] (M = [.], SD = [.]), t([df]) = [.], p = [.], 95% CI [[.], [.]], d = [.].</td></tr>
+<tr><td>Paired t test</td><td>A paired-samples t test showed that scores [after] (M = [.], SD = [.]) [differed from / did not differ from] scores [before] (M = [.], SD = [.]), t([df]) = [.], p = [.], d<sub>z</sub> = [.].</td></tr>
+<tr><td>One-way ANOVA</td><td>A one-way ANOVA showed a [significant / non-significant] effect of [factor] on [outcome], F([df<sub>1</sub>], [df<sub>2</sub>]) = [.], p = [.], η² = [.].</td></tr>
+<tr><td>Pearson correlation</td><td>There was a [weak/moderate/strong] [positive/negative] correlation between [X] and [Y], r([df]) = [.], p = [.], 95% CI [[.], [.]].</td></tr>
+<tr><td>Spearman correlation</td><td>A Spearman rank correlation between [X] and [Y] gave r<sub>s</sub>([n]) = [.], p = [.].</td></tr>
+<tr><td>Chi-square</td><td>A chi-square test of independence showed [a significant / no significant] association between [A] and [B], χ²([df], N = [n]) = [.], p = [.], V = [.].</td></tr></table>
+<p><strong>Worked example (paired t, benchmark dataset 1):</strong> A paired-samples t test showed that scores in condition A (M = 68.90, SD = 8.36) were significantly lower than scores in condition B (M = 71.92, SD = 8.01), t(14) = −2.50, p = .026, d<sub>z</sub> = −0.65.</p>
+<p class="muted">More examples: <a href="https://scholarcalc.com/guides/how-to-report-t-test-apa/">how to report a t test in APA</a>, <a href="https://scholarcalc.com/guides/how-to-report-anova-apa/">how to report ANOVA in APA</a>.</p>
+</section>
+
+<section id="validation">
+<h2>Validation summary: 375 checks against Python</h2>
+<p>Each statistic below was computed by the ScholarCalc engine and compared with the reference value from Python. A check passes if the absolute or relative difference is below 0.0001.</p>
+<table><tr><th>Procedure</th><th class="num">Datasets</th><th class="num">Checks</th><th class="num">Passed</th><th class="num">Max abs diff</th></tr>
+<tr><td>Cronbach's alpha</td><td class="num">3</td><td class="num">9</td><td class="num">9</td><td class="num">4.8e-10</td></tr>
+<tr><td>Sample size (Cochran, finite, Yamane)</td><td class="num">3</td><td class="num">9</td><td class="num">9</td><td class="num">2.3e-13</td></tr>
+<tr><td>Independent t (Student, Welch, d, Levene)</td><td class="num">3</td><td class="num">21</td><td class="num">21</td><td class="num">2.3e-08</td></tr>
+<tr><td>Paired t</td><td class="num">3</td><td class="num">6</td><td class="num">6</td><td class="num">1.1e-10</td></tr>
+<tr><td>One-way ANOVA</td><td class="num">3</td><td class="num">9</td><td class="num">9</td><td class="num">2.3e-11</td></tr>
+<tr><td>Pearson correlation</td><td class="num">3</td><td class="num">12</td><td class="num">12</td><td class="num">4.2e-10</td></tr>
+<tr><td>Chi-square</td><td class="num">3</td><td class="num">12</td><td class="num">12</td><td class="num">3.3e-14</td></tr>
+<tr><td>Cohen's d and Hedges' g</td><td class="num">3</td><td class="num">6</td><td class="num">6</td><td class="num">0</td></tr>
+<tr><td>Power analysis (independent t)</td><td class="num">4</td><td class="num">4</td><td class="num">4</td><td class="num">0</td></tr>
+<tr><td>Descriptive statistics</td><td class="num">3</td><td class="num">21</td><td class="num">21</td><td class="num">7.1e-15</td></tr>
+<tr><td>Tukey HSD (statsmodels)</td><td class="num">4</td><td class="num">72</td><td class="num">72</td><td class="num">6.1e-10</td></tr>
+<tr><td>Tukey HSD (pingouin)</td><td class="num">4</td><td class="num">18</td><td class="num">18</td><td class="num">1.4e-11</td></tr>
+<tr><td>Mann-Whitney U</td><td class="num">3</td><td class="num">6</td><td class="num">6</td><td class="num">1.1e-16</td></tr>
+<tr><td>Wilcoxon signed-rank</td><td class="num">3</td><td class="num">6</td><td class="num">6</td><td class="num">1.4e-16</td></tr>
+<tr><td>Kruskal-Wallis</td><td class="num">3</td><td class="num">6</td><td class="num">6</td><td class="num">3.4e-16</td></tr>
+<tr><td>Dunn post hoc (Bonferroni)</td><td class="num">3</td><td class="num">12</td><td class="num">12</td><td class="num">3.3e-16</td></tr>
+<tr><td>Spearman correlation</td><td class="num">3</td><td class="num">6</td><td class="num">6</td><td class="num">2.8e-14</td></tr>
+<tr><td>Linear regression (OLS, VIF)</td><td class="num">3</td><td class="num">45</td><td class="num">45</td><td class="num">1.9e-08</td></tr>
+<tr><td>Cohen's kappa</td><td class="num">3</td><td class="num">15</td><td class="num">15</td><td class="num">3.6e-15</td></tr>
+<tr><td>Repeated-measures ANOVA</td><td class="num">4</td><td class="num">40</td><td class="num">40</td><td class="num">9.1e-09</td></tr>
+<tr><td>RM ANOVA Bonferroni pairwise</td><td class="num">4</td><td class="num">40</td><td class="num">40</td><td class="num">9.0e-10</td></tr>
+<tr><th>Total</th><th class="num"></th><th class="num">375</th><th class="num">375</th><th class="num"></th></tr></table>
+<p class="muted">Reproduce it: clone the repository and run <code>node validate.js</code> in <code>tests/</code>. Expected output: <code>checks 375 fail 0</code>.</p>
+</section>
+
+<section id="choose">
+<h2>Which test should I use?</h2>
+<p>The right test depends on your research question, the number of groups, whether groups are independent or paired, and the level of measurement. The <a href="https://scholarcalc.com/which-statistical-test/">which statistical test chooser</a> walks through these decisions with a flowchart. See also <a href="https://scholarcalc.com/guides/how-to-choose-a-statistical-test/">how to choose a statistical test</a> and the <a href="https://scholarcalc.com/calculators/">full list of ScholarCalc calculators</a>.</p>
+</section>
+</main>
+<footer>
+<p>Data and text on this page: CC BY 4.0. Code in the repository: MIT. Prepared by the ScholarCalc team, December 2026.</p>
+<p>Suggested citation: ScholarCalc. (2026). <em>Thesis statistics formulas &amp; APA 7 quick reference</em>. https://scholarcalc.com/methodology-accuracy/</p>
+</footer>
+</body>
+</html>
