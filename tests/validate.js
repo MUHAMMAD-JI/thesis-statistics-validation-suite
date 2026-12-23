@@ -1,0 +1,23 @@
+const SC=require('../src/sc-core.js');const ref=require('./ref.json');const rows=[];
+function cmp(tool,i,key,ours,theirs){const diff=Math.abs(ours-theirs);rows.push({tool,set:i+1,key,ours:+ours.toPrecision(8),ref:+theirs.toPrecision(8),absDiff:diff,ok:diff<1e-4||diff/Math.abs(theirs)<1e-4});}
+ref.cronbach.forEach((c,i)=>{const r=SC.cronbach(c.data,c.data[0].map((_,j)=>'I'+j));['alpha','ciLow','ciHigh'].forEach(k=>cmp('Cronbach alpha',i,k,r[k],c.ref[k]));});
+ref.sampleSize.forEach((c,i)=>{const r=SC.sampleSize(c.in);cmp('Sample size',i,'n0',r.n0,c.ref.n0);cmp('Sample size',i,'finite',r.finiteRaw,c.ref.finiteRaw);cmp('Sample size',i,'yamane',r.yamaneRaw,c.ref.yamaneRaw);});
+ref.tIndependent.forEach((c,i)=>{const r=SC.tIndependent(c.x,c.y);Object.keys(c.ref).forEach(k=>cmp('Independent t',i,k,r[k],c.ref[k]));});
+ref.tPaired.forEach((c,i)=>{const r=SC.tPaired(c.x,c.y);Object.keys(c.ref).forEach(k=>cmp('Paired t',i,k,r[k],c.ref[k]));});
+ref.anova.forEach((c,i)=>{const r=SC.anova(c.groups);Object.keys(c.ref).forEach(k=>cmp('One-way ANOVA',i,k,r[k],c.ref[k]));});
+ref.pearson.forEach((c,i)=>{const r=SC.pearson(c.x,c.y);Object.keys(c.ref).forEach(k=>cmp('Pearson',i,k,r[k],c.ref[k]));});
+ref.chiSquare.forEach((c,i)=>{const r=SC.chiSquare(c.table);Object.keys(c.ref).forEach(k=>cmp('Chi-square',i,k,r[k],c.ref[k]));});
+ref.cohensD.forEach((c,i)=>{const r=SC.cohensD(c.in);Object.keys(c.ref).forEach(k=>cmp("Cohen's d",i,k,r[k],c.ref[k]));});
+ref.powerAnalysis.forEach((c,i)=>{const r=SC.powerAnalysis(c.in);cmp('Power analysis',i,'nPerGroup',r.nPerGroup,c.ref.nPerGroup);});
+ref.descriptive.forEach((c,i)=>{const r=SC.descriptive(c.x);Object.keys(c.ref).forEach(k=>cmp('Descriptive',i,k,r[k],c.ref[k]));});
+ref.tukey.forEach((c,i)=>{const r=SC.tukey(c.groups);r.pairs.forEach((pr,j)=>{['diff','p','ciLow','ciHigh'].forEach(k=>cmp('Tukey HSD',i,'pair'+(j+1)+'.'+k,pr[k],c.ref[j][k]));cmp('Tukey HSD (pingouin)',i,'pair'+(j+1)+'.p',pr.p,c.pingouin_p[j]);});});
+ref.mannWhitney.forEach((c,i)=>{const r=SC.mannWhitney(c.x,c.y);Object.keys(c.ref).forEach(k=>cmp('Mann-Whitney U',i,k,r[k],c.ref[k]));});
+ref.wilcoxon.forEach((c,i)=>{const r=SC.wilcoxon(c.x,c.y);Object.keys(c.ref).forEach(k=>cmp('Wilcoxon signed-rank',i,k,r[k],c.ref[k]));});
+ref.kruskal.forEach((c,i)=>{const r=SC.kruskal(c.groups);Object.keys(c.ref).forEach(k=>cmp('Kruskal-Wallis',i,k,r[k],c.ref[k]));r.pairs.forEach((pr,j)=>cmp('Dunn post hoc (Bonferroni)',i,'pair'+(j+1)+'.pAdj',pr.pAdj,c.dunn[j]));});
+ref.spearman.forEach((c,i)=>{const r=SC.spearman(c.x,c.y);Object.keys(c.ref).forEach(k=>cmp('Spearman',i,k,r[k],c.ref[k]));});
+ref.regression.forEach((c,i)=>{const r=SC.regression(c.y,c.X,c.X.map((_,j)=>'x'+j));Object.keys(c.ref).forEach(k=>cmp('Linear regression',i,k,r[k],c.ref[k]));r.coefs.forEach((cf,j)=>{cmp('Linear regression',i,'b'+j,cf.b,c.b[j]);cmp('Linear regression',i,'se'+j,cf.se,c.se[j]);cmp('Linear regression',i,'p'+j,cf.p,c.pv[j]);if(j>0)cmp('Linear regression',i,'vif'+j,cf.vif,c.vif[j-1]);});});
+ref.kappa.forEach((c,i)=>{const r=SC.kappa(c.r1,c.r2);Object.keys(c.ref).forEach(k=>cmp("Cohen's kappa",i,k,r[k],c.ref[k]));});
+ref.rmAnova.forEach((c,i)=>{const r=SC.rmAnova(c.m);Object.keys(c.ref).forEach(k=>cmp('Repeated-measures ANOVA',i,k,r[k],c.ref[k]));c.pairs.forEach((pr,j)=>{cmp('RM ANOVA Bonferroni pairwise',i,'pair'+(j+1)+'.t',r.pairs[j].t,pr.t);cmp('RM ANOVA Bonferroni pairwise',i,'pair'+(j+1)+'.pAdj',r.pairs[j].pAdj,pr.pAdj);});});
+require('fs').writeFileSync(__dirname+'/validation-results.json',JSON.stringify(rows,null,1));
+const bad=rows.filter(r=>!r.ok);console.log('checks',rows.length,'fail',bad.length);bad.forEach(b=>console.log(b));
+const by={};rows.forEach(r=>{by[r.tool]=by[r.tool]||{n:0,max:0};by[r.tool].n++;by[r.tool].max=Math.max(by[r.tool].max,r.absDiff)});console.log(by);
