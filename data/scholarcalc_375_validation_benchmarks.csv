@@ -1,0 +1,376 @@
+tool,dataset,statistic,scholarcalc_value,python_reference_value,abs_diff,pass
+Cronbach alpha,1,alpha,0.76413466,0.76413466,0.000e+00,True
+Cronbach alpha,1,ciLow,0.5980486,0.5980486,4.803e-10,True
+Cronbach alpha,1,ciHigh,0.87511797,0.87511797,3.845e-11,True
+Cronbach alpha,2,alpha,0.87949859,0.87949859,1.110e-16,True
+Cronbach alpha,2,ciLow,0.82151268,0.82151268,8.040e-11,True
+Cronbach alpha,2,ciHigh,0.92406189,0.92406189,2.366e-11,True
+Cronbach alpha,3,alpha,0.89412738,0.89412738,1.110e-16,True
+Cronbach alpha,3,ciLow,0.74460719,0.74460719,4.976e-11,True
+Cronbach alpha,3,ciHigh,0.96581794,0.96581794,7.094e-11,True
+Sample size,1,n0,384.14588,384.14588,2.274e-13,True
+Sample size,1,finite,277.73345,277.73345,1.137e-13,True
+Sample size,1,yamane,285.71429,285.71429,0.000e+00,True
+Sample size,2,n0,1548.1425,1548.1425,2.274e-13,True
+Sample size,2,finite,1182.304,1182.304,0.000e+00,True
+Sample size,2,yamane,909.09091,909.09091,0.000e+00,True
+Sample size,3,n0,67.638586,67.638586,2.842e-14,True
+Sample size,3,finite,50.734282,50.734282,1.421e-14,True
+Sample size,3,yamane,66.666667,66.666667,0.000e+00,True
+Independent t,1,t,-1.4469753,-1.4469753,3.997e-15,True
+Independent t,1,p,0.15655596,0.15655596,2.507e-10,True
+Independent t,1,tW,-1.4286508,-1.4286508,3.997e-15,True
+Independent t,1,pW,0.16271735,0.16271735,1.105e-10,True
+Independent t,1,d,-0.47011237,-0.47011237,1.277e-15,True
+Independent t,1,leveneF,1.4502409,1.4502409,8.882e-16,True
+Independent t,1,leveneP,0.23634751,0.23634751,7.943e-09,True
+Independent t,2,t,-1.434358,-1.434358,4.663e-15,True
+Independent t,2,p,0.15795341,0.15795341,2.457e-09,True
+Independent t,2,tW,-1.434358,-1.434358,4.441e-15,True
+Independent t,2,pW,0.15802782,0.15802782,2.268e-09,True
+Independent t,2,d,-0.4056977,-0.4056977,1.221e-15,True
+Independent t,2,leveneF,0.001228847,0.001228847,1.097e-16,True
+Independent t,2,leveneP,0.97218133,0.97218133,2.065e-14,True
+Independent t,3,t,0.45205327,0.45205327,2.331e-15,True
+Independent t,3,p,0.65286068,0.65286068,2.743e-09,True
+Independent t,3,tW,0.45682479,0.45682479,2.331e-15,True
+Independent t,3,pW,0.64955592,0.6495559,2.301e-08,True
+Independent t,3,d,0.11488143,0.11488143,5.829e-16,True
+Independent t,3,leveneF,4.0481524,4.0481524,8.882e-15,True
+Independent t,3,leveneP,0.048716163,0.04871617,6.241e-09,True
+Paired t,1,t,-2.498376,-2.498376,0.000e+00,True
+Paired t,1,p,0.025546683,0.025546683,1.091e-10,True
+Paired t,2,t,-2.2461149,-2.2461149,4.441e-16,True
+Paired t,2,p,0.036782632,0.036782632,2.635e-11,True
+Paired t,3,t,-2.6141498,-2.6141498,0.000e+00,True
+Paired t,3,p,0.015209547,0.015209547,1.736e-11,True
+One-way ANOVA,1,F,2.1179511,2.1179511,4.441e-16,True
+One-way ANOVA,1,p,0.1363355,0.1363355,1.661e-13,True
+One-way ANOVA,1,eta2,0.11375855,0.11375855,1.527e-16,True
+One-way ANOVA,2,F,4.688286,4.688286,4.441e-15,True
+One-way ANOVA,2,p,0.0056788008,0.0056788008,2.317e-11,True
+One-way ANOVA,2,eta2,0.2128947,0.2128947,2.776e-17,True
+One-way ANOVA,3,F,5.2525874,5.2525874,1.776e-15,True
+One-way ANOVA,3,p,0.0095515348,0.0095515348,1.409e-14,True
+One-way ANOVA,3,eta2,0.21220357,0.21220357,8.327e-17,True
+Pearson,1,r,0.2749095,0.2749095,5.551e-17,True
+Pearson,1,p,0.18352765,0.18352765,4.156e-10,True
+Pearson,1,ciLow,-0.13487189,-0.13487189,1.665e-16,True
+Pearson,1,ciHigh,0.60438855,0.60438855,0.000e+00,True
+Pearson,2,r,0.54867449,0.54867449,2.220e-16,True
+Pearson,2,p,0.00064301321,0.00064301321,1.430e-13,True
+Pearson,2,ciLow,0.26363132,0.26363132,2.776e-16,True
+Pearson,2,ciHigh,0.74559378,0.74559378,3.331e-16,True
+Pearson,3,r,0.459831,0.459831,1.110e-16,True
+Pearson,3,p,0.0014834734,0.0014834734,5.407e-12,True
+Pearson,3,ciLow,0.19224563,0.19224563,1.388e-16,True
+Pearson,3,ciHigh,0.66377167,0.66377167,2.220e-16,True
+Chi-square,1,chi2,1.0989011,1.0989011,0.000e+00,True
+Chi-square,1,p,0.29450739,0.29450739,3.342e-14,True
+Chi-square,1,df,1,1,0.000e+00,True
+Chi-square,1,cramerV,0.10482848,0.10482848,0.000e+00,True
+Chi-square,2,chi2,16.369048,16.369048,0.000e+00,True
+Chi-square,2,p,0.00027893722,0.00027893722,3.827e-17,True
+Chi-square,2,df,2,2,0.000e+00,True
+Chi-square,2,cramerV,0.38575837,0.38575837,0.000e+00,True
+Chi-square,3,chi2,8.917181,8.917181,0.000e+00,True
+Chi-square,3,p,0.1782896,0.1782896,2.220e-16,True
+Chi-square,3,df,6,6,0.000e+00,True
+Chi-square,3,cramerV,0.19605133,0.19605133,0.000e+00,True
+Cohen's d,1,d,0.49975217,0.49975217,0.000e+00,True
+Cohen's d,1,g,0.49302905,0.49302905,0.000e+00,True
+Cohen's d,2,d,0.55037821,0.55037821,0.000e+00,True
+Cohen's d,2,g,0.54592772,0.54592772,0.000e+00,True
+Cohen's d,3,d,0.1166265,0.1166265,0.000e+00,True
+Cohen's d,3,g,0.11309237,0.11309237,0.000e+00,True
+Power analysis,1,nPerGroup,64,64,0.000e+00,True
+Power analysis,2,nPerGroup,235,235,0.000e+00,True
+Power analysis,3,nPerGroup,39,39,0.000e+00,True
+Power analysis,4,nPerGroup,51,51,0.000e+00,True
+Descriptive,1,mean,5.76925,5.76925,8.882e-16,True
+Descriptive,1,sd,4.9277047,4.9277047,0.000e+00,True
+Descriptive,1,median,4.53,4.53,0.000e+00,True
+Descriptive,1,q1,2.9225,2.9225,0.000e+00,True
+Descriptive,1,q3,6.4825,6.4825,0.000e+00,True
+Descriptive,1,skew,3.3609236,3.3609236,4.441e-16,True
+Descriptive,1,kurt,15.194219,15.194219,7.105e-15,True
+Descriptive,2,mean,9.1255,9.1255,1.776e-15,True
+Descriptive,2,sd,5.8609537,5.8609537,0.000e+00,True
+Descriptive,2,median,7.865,7.865,0.000e+00,True
+Descriptive,2,q1,4.79,4.79,0.000e+00,True
+Descriptive,2,q3,11.98,11.98,0.000e+00,True
+Descriptive,2,skew,1.0840449,1.0840449,4.441e-16,True
+Descriptive,2,kurt,1.0494704,1.0494704,1.110e-15,True
+Descriptive,3,mean,11.414875,11.414875,3.553e-15,True
+Descriptive,3,sd,6.7103495,6.7103495,8.882e-16,True
+Descriptive,3,median,10.555,10.555,0.000e+00,True
+Descriptive,3,q1,6.46,6.46,0.000e+00,True
+Descriptive,3,q3,14.4725,14.4725,0.000e+00,True
+Descriptive,3,skew,1.2828373,1.2828373,1.110e-15,True
+Descriptive,3,kurt,2.6966459,2.6966459,3.109e-15,True
+Tukey HSD,1,pair1.diff,2.313,2.313,0.000e+00,True
+Tukey HSD,1,pair1.p,0.32055738,0.32055738,1.680e-12,True
+Tukey HSD,1,pair1.ciLow,-1.586869,-1.586869,7.693e-11,True
+Tukey HSD,1,pair1.ciHigh,6.212869,6.212869,7.693e-11,True
+Tukey HSD (pingouin),1,pair1.p,0.32055738,0.32055738,1.679e-12,True
+Tukey HSD,1,pair2.diff,5.1708333,5.1708333,0.000e+00,True
+Tukey HSD,1,pair2.p,0.0055580371,0.0055580371,2.335e-12,True
+Tukey HSD,1,pair2.ciLow,1.4181826,1.4181826,7.403e-11,True
+Tukey HSD,1,pair2.ciHigh,8.923484,8.923484,7.403e-11,True
+Tukey HSD (pingouin),1,pair2.p,0.0055580371,0.0055580371,2.335e-12,True
+Tukey HSD,1,pair3.diff,2.8578333,2.8578333,0.000e+00,True
+Tukey HSD,1,pair3.p,0.12839137,0.12839137,2.569e-12,True
+Tukey HSD,1,pair3.ciLow,-0.66246506,-0.66246506,6.944e-11,True
+Tukey HSD,1,pair3.ciHigh,6.3781317,6.3781317,6.944e-11,True
+Tukey HSD (pingouin),1,pair3.p,0.12839137,0.12839137,2.569e-12,True
+Tukey HSD,2,pair1.diff,4.1097778,4.1097778,0.000e+00,True
+Tukey HSD,2,pair1.p,0.17257566,0.17257566,1.175e-11,True
+Tukey HSD,2,pair1.ciLow,-1.1561917,-1.1561917,4.208e-10,True
+Tukey HSD,2,pair1.ciHigh,9.3757472,9.3757472,4.208e-10,True
+Tukey HSD (pingouin),2,pair1.p,0.17257566,0.17257566,1.175e-11,True
+Tukey HSD,2,pair2.diff,7.1392063,7.1392063,0.000e+00,True
+Tukey HSD,2,pair2.p,0.001968433,0.001968433,7.769e-12,True
+Tukey HSD,2,pair2.ciLow,2.2425296,2.2425296,3.913e-10,True
+Tukey HSD,2,pair2.ciHigh,12.035883,12.035883,3.913e-10,True
+Tukey HSD (pingouin),2,pair2.p,0.001968433,0.001968433,7.769e-12,True
+Tukey HSD,2,pair3.diff,1.1288889,1.1288889,0.000e+00,True
+Tukey HSD,2,pair3.p,0.94285583,0.94285583,2.013e-12,True
+Tukey HSD,2,pair3.ciLow,-4.2738818,-4.2738818,4.318e-10,True
+Tukey HSD,2,pair3.ciHigh,6.5316596,6.5316596,4.318e-10,True
+Tukey HSD (pingouin),2,pair3.p,0.94285583,0.94285583,2.013e-12,True
+Tukey HSD,2,pair4.diff,3.0294286,3.0294286,0.000e+00,True
+Tukey HSD,2,pair4.p,0.33017243,0.33017243,6.482e-12,True
+Tukey HSD,2,pair4.ciLow,-1.7158793,-1.7158793,3.792e-10,True
+Tukey HSD,2,pair4.ciHigh,7.7747364,7.7747364,3.792e-10,True
+Tukey HSD (pingouin),2,pair4.p,0.33017243,0.33017243,6.482e-12,True
+Tukey HSD,2,pair5.diff,-2.9808889,-2.9808889,0.000e+00,True
+Tukey HSD,2,pair5.p,0.4354698,0.4354698,5.230e-12,True
+Tukey HSD,2,pair5.ciLow,-8.2468584,-8.2468584,4.208e-10,True
+Tukey HSD,2,pair5.ciHigh,2.2850806,2.2850806,4.208e-10,True
+Tukey HSD (pingouin),2,pair5.p,0.4354698,0.4354698,5.230e-12,True
+Tukey HSD,2,pair6.diff,-6.0103175,-6.0103175,0.000e+00,True
+Tukey HSD,2,pair6.p,0.01094276,0.01094276,8.510e-12,True
+Tukey HSD,2,pair6.ciLow,-10.906994,-10.906994,3.913e-10,True
+Tukey HSD,2,pair6.ciHigh,-1.1136407,-1.1136407,3.913e-10,True
+Tukey HSD (pingouin),2,pair6.p,0.01094276,0.01094276,8.510e-12,True
+Tukey HSD,3,pair1.diff,4.712,4.712,0.000e+00,True
+Tukey HSD,3,pair1.p,0.049682555,0.049682555,5.441e-12,True
+Tukey HSD,3,pair1.ciLow,0.005513872,0.0055138722,2.004e-10,True
+Tukey HSD,3,pair1.ciHigh,9.4184861,9.4184861,2.004e-10,True
+Tukey HSD (pingouin),3,pair1.p,0.049682555,0.049682555,5.441e-12,True
+Tukey HSD,3,pair2.diff,5.2535,5.2535,0.000e+00,True
+Tukey HSD,3,pair2.p,0.012510301,0.012510301,5.424e-12,True
+Tukey HSD,3,pair2.ciLow,1.0111307,1.0111307,1.806e-10,True
+Tukey HSD,3,pair2.ciHigh,9.4958693,9.4958693,1.806e-10,True
+Tukey HSD (pingouin),3,pair2.p,0.012510301,0.012510301,5.424e-12,True
+Tukey HSD,3,pair3.diff,0.5415,0.5415,0.000e+00,True
+Tukey HSD,3,pair3.p,0.94744769,0.94744769,2.949e-13,True
+Tukey HSD,3,pair3.ciLow,-3.7008693,-3.7008693,1.806e-10,True
+Tukey HSD,3,pair3.ciHigh,4.7838693,4.7838693,1.806e-10,True
+Tukey HSD (pingouin),3,pair3.p,0.94744769,0.94744769,2.949e-13,True
+Tukey HSD,4,pair1.diff,2.8410909,2.8410909,0.000e+00,True
+Tukey HSD,4,pair1.p,0.39132652,0.39132652,7.286e-12,True
+Tukey HSD,4,pair1.ciLow,-1.9116352,-1.9116352,5.809e-10,True
+Tukey HSD,4,pair1.ciHigh,7.593817,7.593817,5.809e-10,True
+Tukey HSD (pingouin),4,pair1.p,0.39132652,0.39132652,7.287e-12,True
+Tukey HSD,4,pair2.diff,5.0790909,5.0790909,0.000e+00,True
+Tukey HSD,4,pair2.p,0.011232092,0.011232092,1.430e-11,True
+Tukey HSD,4,pair2.ciLow,0.91619183,0.91619183,5.088e-10,True
+Tukey HSD,4,pair2.ciHigh,9.24199,9.24199,5.088e-10,True
+Tukey HSD (pingouin),4,pair2.p,0.011232092,0.011232092,1.430e-11,True
+Tukey HSD,4,pair3.diff,1.5213131,1.5213131,0.000e+00,True
+Tukey HSD,4,pair3.p,0.83954074,0.83954074,3.371e-12,True
+Tukey HSD,4,pair3.ciLow,-3.3677639,-3.3677639,5.976e-10,True
+Tukey HSD,4,pair3.ciHigh,6.4103902,6.4103902,5.976e-10,True
+Tukey HSD (pingouin),4,pair3.p,0.83954074,0.83954074,3.372e-12,True
+Tukey HSD,4,pair4.diff,2.238,2.238,0.000e+00,True
+Tukey HSD,4,pair4.p,0.5104698,0.5104698,6.044e-12,True
+Tukey HSD,4,pair4.ciLow,-2.0521477,-2.0521477,5.244e-10,True
+Tukey HSD,4,pair4.ciHigh,6.5281477,6.5281477,5.244e-10,True
+Tukey HSD (pingouin),4,pair4.p,0.5104698,0.5104698,6.043e-12,True
+Tukey HSD,4,pair5.diff,-1.3197778,-1.3197778,0.000e+00,True
+Tukey HSD,4,pair5.p,0.8945461,0.8945461,2.888e-12,True
+Tukey HSD,4,pair5.ciLow,-6.3176486,-6.3176486,6.109e-10,True
+Tukey HSD,4,pair5.ciHigh,3.678093,3.678093,6.109e-10,True
+Tukey HSD (pingouin),4,pair5.p,0.8945461,0.8945461,2.888e-12,True
+Tukey HSD,4,pair6.diff,-3.5577778,-3.5577778,0.000e+00,True
+Tukey HSD,4,pair6.p,0.15680812,0.15680812,1.424e-11,True
+Tukey HSD,4,pair6.ciLow,-7.9985025,-7.9985025,5.428e-10,True
+Tukey HSD,4,pair6.ciHigh,0.88294696,0.88294696,5.428e-10,True
+Tukey HSD (pingouin),4,pair6.p,0.15680812,0.15680812,1.424e-11,True
+Mann-Whitney U,1,U1,49,49,0.000e+00,True
+Mann-Whitney U,1,p,0.46699627,0.46699627,1.110e-16,True
+Mann-Whitney U,2,U1,60.5,60.5,0.000e+00,True
+Mann-Whitney U,2,p,0.018426284,0.018426284,5.898e-17,True
+Mann-Whitney U,3,U1,165.5,165.5,0.000e+00,True
+Mann-Whitney U,3,p,0.35029514,0.35029514,1.110e-16,True
+Wilcoxon signed-rank,1,T,16.5,16.5,0.000e+00,True
+Wilcoxon signed-rank,1,p,0.041747551,0.041747551,6.939e-17,True
+Wilcoxon signed-rank,2,T,31,31,0.000e+00,True
+Wilcoxon signed-rank,2,p,0.0054999524,0.0054999524,1.370e-16,True
+Wilcoxon signed-rank,3,T,27,27,0.000e+00,True
+Wilcoxon signed-rank,3,p,0.00025869075,0.00025869075,4.299e-17,True
+Kruskal-Wallis,1,H,1.3209247,1.3209247,0.000e+00,True
+Kruskal-Wallis,1,p,0.51661241,0.51661241,2.220e-16,True
+Dunn post hoc (Bonferroni),1,pair1.pAdj,1,1,0.000e+00,True
+Dunn post hoc (Bonferroni),1,pair2.pAdj,0.84249433,0.84249433,3.331e-16,True
+Dunn post hoc (Bonferroni),1,pair3.pAdj,1,1,0.000e+00,True
+Kruskal-Wallis,2,H,7.6841874,7.6841874,0.000e+00,True
+Kruskal-Wallis,2,p,0.053010049,0.053010049,3.400e-16,True
+Dunn post hoc (Bonferroni),2,pair1.pAdj,1,1,0.000e+00,True
+Dunn post hoc (Bonferroni),2,pair2.pAdj,0.66324304,0.66324304,2.220e-16,True
+Dunn post hoc (Bonferroni),2,pair3.pAdj,1,1,0.000e+00,True
+Dunn post hoc (Bonferroni),2,pair4.pAdj,1,1,0.000e+00,True
+Dunn post hoc (Bonferroni),2,pair5.pAdj,1,1,0.000e+00,True
+Dunn post hoc (Bonferroni),2,pair6.pAdj,0.035216608,0.035216608,2.637e-16,True
+Kruskal-Wallis,3,H,0.37704336,0.37704336,0.000e+00,True
+Kruskal-Wallis,3,p,0.82818255,0.82818255,0.000e+00,True
+Dunn post hoc (Bonferroni),3,pair1.pAdj,1,1,0.000e+00,True
+Dunn post hoc (Bonferroni),3,pair2.pAdj,1,1,0.000e+00,True
+Dunn post hoc (Bonferroni),3,pair3.pAdj,1,1,0.000e+00,True
+Spearman,1,rho,0.77142857,0.77142857,1.110e-16,True
+Spearman,1,p,6.8124694e-05,6.8124694e-05,3.528e-16,True
+Spearman,2,rho,0.67341491,0.67341491,0.000e+00,True
+Spearman,2,p,4.5346962e-05,4.5346962e-05,2.791e-14,True
+Spearman,3,rho,0.76585366,0.76585366,1.110e-16,True
+Spearman,3,p,8.5130842e-09,8.5130843e-09,3.598e-17,True
+Linear regression,1,R2,0.19603931,0.19603931,0.000e+00,True
+Linear regression,1,adjR2,0.17488245,0.17488245,0.000e+00,True
+Linear regression,1,F,9.2659926,9.2659926,0.000e+00,True
+Linear regression,1,pF,0.0042229034,0.0042229034,6.715e-11,True
+Linear regression,1,b0,0.073177875,0.073177875,2.776e-17,True
+Linear regression,1,se0,0.13602633,0.13602633,2.776e-17,True
+Linear regression,1,p0,0.5937359,0.59373591,8.260e-09,True
+Linear regression,1,b1,0.46733257,0.46733257,0.000e+00,True
+Linear regression,1,se1,0.15352534,0.15352534,5.551e-17,True
+Linear regression,1,p1,0.0042229034,0.0042229034,2.355e-11,True
+Linear regression,1,vif1,1,1,0.000e+00,True
+Linear regression,2,R2,0.59054631,0.59054631,0.000e+00,True
+Linear regression,2,adjR2,0.57312275,0.57312275,1.110e-16,True
+Linear regression,2,F,33.893548,33.893548,1.421e-14,True
+Linear regression,2,pF,7.7057094e-10,7.7057091e-10,2.574e-17,True
+Linear regression,2,b0,-0.31194797,-0.31194797,0.000e+00,True
+Linear regression,2,se0,0.15611501,0.15611501,0.000e+00,True
+Linear regression,2,p0,0.051499981,0.051499981,4.579e-11,True
+Linear regression,2,b1,0.68716363,0.68716363,2.220e-16,True
+Linear regression,2,se1,0.12434026,0.12434026,5.551e-17,True
+Linear regression,2,p1,1.3910647e-06,1.3910647e-06,2.978e-15,True
+Linear regression,2,vif1,1.006706,1.006706,4.441e-16,True
+Linear regression,2,b2,0.833275,0.833275,4.441e-16,True
+Linear regression,2,se2,0.1479677,0.1479677,1.110e-16,True
+Linear regression,2,p2,9.6792348e-07,9.6792348e-07,1.544e-15,True
+Linear regression,2,vif2,1.006706,1.006706,2.220e-16,True
+Linear regression,3,R2,0.7310789,0.7310789,1.110e-16,True
+Linear regression,3,adjR2,0.71667241,0.71667241,0.000e+00,True
+Linear regression,3,F,50.746506,50.746506,2.132e-14,True
+Linear regression,3,pF,5.5511151e-16,5.5717297e-16,2.061e-18,True
+Linear regression,3,b0,-0.014812794,-0.014812794,5.551e-17,True
+Linear regression,3,se0,0.13356317,0.13356317,2.776e-17,True
+Linear regression,3,p0,0.91208837,0.91208838,1.925e-08,True
+Linear regression,3,b1,0.30967182,0.30967182,5.551e-17,True
+Linear regression,3,se1,0.1179345,0.1179345,1.388e-17,True
+Linear regression,3,p1,0.011126336,0.011126336,6.583e-11,True
+Linear regression,3,vif1,1.0175137,1.0175137,6.661e-16,True
+Linear regression,3,b2,0.9673934,0.9673934,4.441e-16,True
+Linear regression,3,se2,0.13659711,0.13659711,0.000e+00,True
+Linear regression,3,p2,2.5323661e-09,2.5323661e-09,1.220e-17,True
+Linear regression,3,vif2,1.0158489,1.0158489,4.441e-16,True
+Linear regression,3,b3,1.4095194,1.4095194,2.220e-16,True
+Linear regression,3,se3,0.14157737,0.14157737,0.000e+00,True
+Linear regression,3,p3,5.3734794e-14,5.3667943e-14,6.685e-17,True
+Linear regression,3,vif3,1.0018932,1.0018932,4.441e-16,True
+Cohen's kappa,1,kappa,0.73684211,0.73684211,0.000e+00,True
+Cohen's kappa,1,se,0.10972467,0.10972467,2.776e-17,True
+Cohen's kappa,1,se0,0.15789474,0.15789474,1.110e-16,True
+Cohen's kappa,1,z,4.6666667,4.6666667,3.553e-15,True
+Cohen's kappa,1,p,3.0612535e-06,3.0612535e-06,1.264e-16,True
+Cohen's kappa,2,kappa,0.75232198,0.75232198,2.220e-16,True
+Cohen's kappa,2,se,0.080868541,0.080868541,5.551e-17,True
+Cohen's kappa,2,se0,0.10117067,0.10117067,1.388e-17,True
+Cohen's kappa,2,z,7.4361667,7.4361667,2.665e-15,True
+Cohen's kappa,2,p,1.0369483e-13,1.0364906e-13,4.577e-17,True
+Cohen's kappa,3,kappa,0.63705104,0.63705104,1.110e-16,True
+Cohen's kappa,3,se,0.075328867,0.075328867,0.000e+00,True
+Cohen's kappa,3,se0,0.07486244,0.07486244,0.000e+00,True
+Cohen's kappa,3,z,8.5096217,8.5096217,1.776e-15,True
+Cohen's kappa,3,p,0,1.7450178e-17,1.745e-17,True
+Repeated-measures ANOVA,1,ssc,1067.8,1067.8,0.000e+00,True
+Repeated-measures ANOVA,1,sse,50.7,50.7,2.842e-13,True
+Repeated-measures ANOVA,1,F,189.5503,189.5503,1.080e-12,True
+Repeated-measures ANOVA,1,p,0,3.0272888e-18,3.027e-18,True
+Repeated-measures ANOVA,1,ng2,0.71683673,0.71683673,0.000e+00,True
+Repeated-measures ANOVA,1,gg,0.74983591,0.74983591,3.331e-16,True
+Repeated-measures ANOVA,1,hf,1,1,0.000e+00,True
+Repeated-measures ANOVA,1,W,0.42191435,0.42191435,8.882e-16,True
+Repeated-measures ANOVA,1,chi,6.6639144,6.6639144,1.510e-14,True
+Repeated-measures ANOVA,1,mp,0.25021512,0.25021512,2.054e-15,True
+Repeated-measures ANOVA,1,pGG,3.5527137e-14,3.5550831e-14,2.369e-17,True
+RM ANOVA Bonferroni pairwise,1,pair1.t,-6.1428571,-6.1428571,8.882e-16,True
+RM ANOVA Bonferroni pairwise,1,pair1.pAdj,0.0010210923,0.0010210923,1.318e-14,True
+RM ANOVA Bonferroni pairwise,1,pair2.t,-14.613355,-14.613355,1.776e-15,True
+RM ANOVA Bonferroni pairwise,1,pair2.pAdj,8.490036e-07,8.490036e-07,5.274e-16,True
+RM ANOVA Bonferroni pairwise,1,pair3.t,-35.500207,-35.500207,1.421e-14,True
+RM ANOVA Bonferroni pairwise,1,pair3.pAdj,3.3136027e-10,3.3136055e-10,2.766e-16,True
+RM ANOVA Bonferroni pairwise,1,pair4.t,-7.855844,-7.855844,8.882e-16,True
+RM ANOVA Bonferroni pairwise,1,pair4.pAdj,0.00015352946,0.00015352946,3.223e-16,True
+RM ANOVA Bonferroni pairwise,1,pair5.t,-16.319053,-16.319053,3.553e-15,True
+RM ANOVA Bonferroni pairwise,1,pair5.pAdj,3.2486572e-07,3.2486572e-07,3.597e-16,True
+RM ANOVA Bonferroni pairwise,1,pair6.t,-6.5670247,-6.5670247,0.000e+00,True
+RM ANOVA Bonferroni pairwise,1,pair6.pAdj,0.00061873096,0.00061873096,4.221e-15,True
+Repeated-measures ANOVA,2,ssc,38.617222,38.617222,5.684e-14,True
+Repeated-measures ANOVA,2,sse,290.52944,290.52944,0.000e+00,True
+Repeated-measures ANOVA,2,F,1.4621218,1.4621218,1.998e-15,True
+Repeated-measures ANOVA,2,p,0.25340058,0.25340059,2.065e-09,True
+Repeated-measures ANOVA,2,ng2,0.088669454,0.088669454,1.249e-16,True
+Repeated-measures ANOVA,2,gg,0.86104846,0.86104846,3.331e-16,True
+Repeated-measures ANOVA,2,hf,1,1,0.000e+00,True
+Repeated-measures ANOVA,2,W,0.83862518,0.83862518,2.220e-16,True
+Repeated-measures ANOVA,2,chi,1.7599142,1.7599142,2.442e-15,True
+Repeated-measures ANOVA,2,mp,0.41480071,0.41480071,3.331e-16,True
+Repeated-measures ANOVA,2,pGG,0.25514653,0.25514653,4.644e-10,True
+RM ANOVA Bonferroni pairwise,2,pair1.t,-0.6195916,-0.6195916,1.110e-16,True
+RM ANOVA Bonferroni pairwise,2,pair1.pAdj,1,1,0.000e+00,True
+RM ANOVA Bonferroni pairwise,2,pair2.t,-2.103661,-2.103661,0.000e+00,True
+RM ANOVA Bonferroni pairwise,2,pair2.pAdj,0.17767105,0.17767105,3.584e-10,True
+RM ANOVA Bonferroni pairwise,2,pair3.t,-0.9214777,-0.9214777,0.000e+00,True
+RM ANOVA Bonferroni pairwise,2,pair3.pAdj,1,1,0.000e+00,True
+Repeated-measures ANOVA,3,ssc,359.75439,359.75439,2.274e-13,True
+Repeated-measures ANOVA,3,sse,500.61589,500.61589,1.194e-12,True
+Repeated-measures ANOVA,3,F,10.06073,10.06073,3.020e-14,True
+Repeated-measures ANOVA,3,p,3.3037863e-06,3.3037863e-06,5.048e-18,True
+Repeated-measures ANOVA,3,ng2,0.2674037,0.2674037,3.886e-16,True
+Repeated-measures ANOVA,3,gg,0.58666973,0.58666973,1.110e-16,True
+Repeated-measures ANOVA,3,hf,0.71224725,0.71224725,3.331e-16,True
+Repeated-measures ANOVA,3,W,0.26875457,0.26875457,1.110e-16,True
+Repeated-measures ANOVA,3,chi,16.314962,16.314962,3.553e-15,True
+Repeated-measures ANOVA,3,mp,0.062688547,0.062688547,1.527e-16,True
+Repeated-measures ANOVA,3,pGG,0.00021068457,0.00021068457,2.010e-13,True
+RM ANOVA Bonferroni pairwise,3,pair1.t,-0.97306244,-0.97306244,1.110e-16,True
+RM ANOVA Bonferroni pairwise,3,pair1.pAdj,1,1,0.000e+00,True
+RM ANOVA Bonferroni pairwise,3,pair2.t,-4.1886023,-4.1886023,0.000e+00,True
+RM ANOVA Bonferroni pairwise,3,pair2.pAdj,0.0091050153,0.0091050153,1.354e-13,True
+RM ANOVA Bonferroni pairwise,3,pair3.t,-2.5327705,-2.5327705,0.000e+00,True
+RM ANOVA Bonferroni pairwise,3,pair3.pAdj,0.23902383,0.23902383,9.008e-10,True
+RM ANOVA Bonferroni pairwise,3,pair4.t,-4.6380147,-4.6380147,0.000e+00,True
+RM ANOVA Bonferroni pairwise,3,pair4.pAdj,0.0038371322,0.0038371322,8.379e-15,True
+RM ANOVA Bonferroni pairwise,3,pair5.t,-2.0180545,-2.0180545,0.000e+00,True
+RM ANOVA Bonferroni pairwise,3,pair5.pAdj,0.63171225,0.63171225,5.392e-11,True
+RM ANOVA Bonferroni pairwise,3,pair6.t,-1.5785276,-1.5785276,0.000e+00,True
+RM ANOVA Bonferroni pairwise,3,pair6.pAdj,1,1,0.000e+00,True
+RM ANOVA Bonferroni pairwise,3,pair7.t,-4.425989,-4.425989,8.882e-16,True
+RM ANOVA Bonferroni pairwise,3,pair7.pAdj,0.0057532706,0.0057532706,3.545e-14,True
+RM ANOVA Bonferroni pairwise,3,pair8.t,0.78219272,0.78219272,1.110e-16,True
+RM ANOVA Bonferroni pairwise,3,pair8.pAdj,1,1,0.000e+00,True
+RM ANOVA Bonferroni pairwise,3,pair9.t,-2.2731936,-2.2731936,0.000e+00,True
+RM ANOVA Bonferroni pairwise,3,pair9.pAdj,0.39294885,0.39294885,1.103e-11,True
+RM ANOVA Bonferroni pairwise,3,pair10.t,-3.0246958,-3.0246958,4.441e-16,True
+RM ANOVA Bonferroni pairwise,3,pair10.pAdj,0.090950984,0.090950984,6.109e-11,True
+Repeated-measures ANOVA,4,ssc,5.4289,5.4289,7.994e-15,True
+Repeated-measures ANOVA,4,sse,15.847,15.847,7.105e-15,True
+Repeated-measures ANOVA,4,F,2.3980753,2.3980753,4.885e-15,True
+Repeated-measures ANOVA,4,p,0.16541324,0.16541325,9.060e-09,True
+Repeated-measures ANOVA,4,ng2,0.20651785,0.20651785,3.053e-16,True
+Repeated-measures ANOVA,4,gg,1,1,0.000e+00,True
+Repeated-measures ANOVA,4,hf,1,1,0.000e+00,True
+RM ANOVA Bonferroni pairwise,4,pair1.t,-1.548572,-1.548572,2.220e-16,True
+RM ANOVA Bonferroni pairwise,4,pair1.pAdj,0.16541325,0.16541325,2.241e-11,True

@@ -1,0 +1,3377 @@
+[
+ {
+  "tool": "Cronbach alpha",
+  "set": 1,
+  "key": "alpha",
+  "ours": 0.76413466,
+  "ref": 0.76413466,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Cronbach alpha",
+  "set": 1,
+  "key": "ciLow",
+  "ours": 0.5980486,
+  "ref": 0.5980486,
+  "absDiff": 4.803074604708968e-10,
+  "ok": true
+ },
+ {
+  "tool": "Cronbach alpha",
+  "set": 1,
+  "key": "ciHigh",
+  "ours": 0.87511797,
+  "ref": 0.87511797,
+  "absDiff": 3.8453795703219384e-11,
+  "ok": true
+ },
+ {
+  "tool": "Cronbach alpha",
+  "set": 2,
+  "key": "alpha",
+  "ours": 0.87949859,
+  "ref": 0.87949859,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Cronbach alpha",
+  "set": 2,
+  "key": "ciLow",
+  "ours": 0.82151268,
+  "ref": 0.82151268,
+  "absDiff": 8.039768850665041e-11,
+  "ok": true
+ },
+ {
+  "tool": "Cronbach alpha",
+  "set": 2,
+  "key": "ciHigh",
+  "ours": 0.92406189,
+  "ref": 0.92406189,
+  "absDiff": 2.3660517989299024e-11,
+  "ok": true
+ },
+ {
+  "tool": "Cronbach alpha",
+  "set": 3,
+  "key": "alpha",
+  "ours": 0.89412738,
+  "ref": 0.89412738,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Cronbach alpha",
+  "set": 3,
+  "key": "ciLow",
+  "ours": 0.74460719,
+  "ref": 0.74460719,
+  "absDiff": 4.976130618672414e-11,
+  "ok": true
+ },
+ {
+  "tool": "Cronbach alpha",
+  "set": 3,
+  "key": "ciHigh",
+  "ours": 0.96581794,
+  "ref": 0.96581794,
+  "absDiff": 7.094436149657213e-11,
+  "ok": true
+ },
+ {
+  "tool": "Sample size",
+  "set": 1,
+  "key": "n0",
+  "ours": 384.14588,
+  "ref": 384.14588,
+  "absDiff": 2.2737367544323206e-13,
+  "ok": true
+ },
+ {
+  "tool": "Sample size",
+  "set": 1,
+  "key": "finite",
+  "ours": 277.73345,
+  "ref": 277.73345,
+  "absDiff": 1.1368683772161603e-13,
+  "ok": true
+ },
+ {
+  "tool": "Sample size",
+  "set": 1,
+  "key": "yamane",
+  "ours": 285.71429,
+  "ref": 285.71429,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Sample size",
+  "set": 2,
+  "key": "n0",
+  "ours": 1548.1425,
+  "ref": 1548.1425,
+  "absDiff": 2.2737367544323206e-13,
+  "ok": true
+ },
+ {
+  "tool": "Sample size",
+  "set": 2,
+  "key": "finite",
+  "ours": 1182.304,
+  "ref": 1182.304,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Sample size",
+  "set": 2,
+  "key": "yamane",
+  "ours": 909.09091,
+  "ref": 909.09091,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Sample size",
+  "set": 3,
+  "key": "n0",
+  "ours": 67.638586,
+  "ref": 67.638586,
+  "absDiff": 2.842170943040401e-14,
+  "ok": true
+ },
+ {
+  "tool": "Sample size",
+  "set": 3,
+  "key": "finite",
+  "ours": 50.734282,
+  "ref": 50.734282,
+  "absDiff": 1.4210854715202004e-14,
+  "ok": true
+ },
+ {
+  "tool": "Sample size",
+  "set": 3,
+  "key": "yamane",
+  "ours": 66.666667,
+  "ref": 66.666667,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 1,
+  "key": "t",
+  "ours": -1.4469753,
+  "ref": -1.4469753,
+  "absDiff": 3.9968028886505635e-15,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 1,
+  "key": "p",
+  "ours": 0.15655596,
+  "ref": 0.15655596,
+  "absDiff": 2.5070417963846126e-10,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 1,
+  "key": "tW",
+  "ours": -1.4286508,
+  "ref": -1.4286508,
+  "absDiff": 3.9968028886505635e-15,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 1,
+  "key": "pW",
+  "ours": 0.16271735,
+  "ref": 0.16271735,
+  "absDiff": 1.1049508530369678e-10,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 1,
+  "key": "d",
+  "ours": -0.47011237,
+  "ref": -0.47011237,
+  "absDiff": 1.27675647831893e-15,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 1,
+  "key": "leveneF",
+  "ours": 1.4502409,
+  "ref": 1.4502409,
+  "absDiff": 8.881784197001252e-16,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 1,
+  "key": "leveneP",
+  "ours": 0.23634751,
+  "ref": 0.23634751,
+  "absDiff": 7.942980578823366e-9,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 2,
+  "key": "t",
+  "ours": -1.434358,
+  "ref": -1.434358,
+  "absDiff": 4.6629367034256575e-15,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 2,
+  "key": "p",
+  "ours": 0.15795341,
+  "ref": 0.15795341,
+  "absDiff": 2.4573800772031973e-9,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 2,
+  "key": "tW",
+  "ours": -1.434358,
+  "ref": -1.434358,
+  "absDiff": 4.440892098500626e-15,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 2,
+  "key": "pW",
+  "ours": 0.15802782,
+  "ref": 0.15802782,
+  "absDiff": 2.2682465350420955e-9,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 2,
+  "key": "d",
+  "ours": -0.4056977,
+  "ref": -0.4056977,
+  "absDiff": 1.2212453270876722e-15,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 2,
+  "key": "leveneF",
+  "ours": 0.001228847,
+  "ref": 0.001228847,
+  "absDiff": 1.0972125985553305e-16,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 2,
+  "key": "leveneP",
+  "ours": 0.97218133,
+  "ref": 0.97218133,
+  "absDiff": 2.0650148258027912e-14,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 3,
+  "key": "t",
+  "ours": 0.45205327,
+  "ref": 0.45205327,
+  "absDiff": 2.3314683517128287e-15,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 3,
+  "key": "p",
+  "ours": 0.65286068,
+  "ref": 0.65286068,
+  "absDiff": 2.743272053962187e-9,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 3,
+  "key": "tW",
+  "ours": 0.45682479,
+  "ref": 0.45682479,
+  "absDiff": 2.3314683517128287e-15,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 3,
+  "key": "pW",
+  "ours": 0.64955592,
+  "ref": 0.6495559,
+  "absDiff": 2.3010211069873776e-8,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 3,
+  "key": "d",
+  "ours": 0.11488143,
+  "ref": 0.11488143,
+  "absDiff": 5.828670879282072e-16,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 3,
+  "key": "leveneF",
+  "ours": 4.0481524,
+  "ref": 4.0481524,
+  "absDiff": 8.881784197001252e-15,
+  "ok": true
+ },
+ {
+  "tool": "Independent t",
+  "set": 3,
+  "key": "leveneP",
+  "ours": 0.048716163,
+  "ref": 0.04871617,
+  "absDiff": 6.24118642184035e-9,
+  "ok": true
+ },
+ {
+  "tool": "Paired t",
+  "set": 1,
+  "key": "t",
+  "ours": -2.498376,
+  "ref": -2.498376,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Paired t",
+  "set": 1,
+  "key": "p",
+  "ours": 0.025546683,
+  "ref": 0.025546683,
+  "absDiff": 1.0906828912249367e-10,
+  "ok": true
+ },
+ {
+  "tool": "Paired t",
+  "set": 2,
+  "key": "t",
+  "ours": -2.2461149,
+  "ref": -2.2461149,
+  "absDiff": 4.440892098500626e-16,
+  "ok": true
+ },
+ {
+  "tool": "Paired t",
+  "set": 2,
+  "key": "p",
+  "ours": 0.036782632,
+  "ref": 0.036782632,
+  "absDiff": 2.6349498971622864e-11,
+  "ok": true
+ },
+ {
+  "tool": "Paired t",
+  "set": 3,
+  "key": "t",
+  "ours": -2.6141498,
+  "ref": -2.6141498,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Paired t",
+  "set": 3,
+  "key": "p",
+  "ours": 0.015209547,
+  "ref": 0.015209547,
+  "absDiff": 1.736466352653121e-11,
+  "ok": true
+ },
+ {
+  "tool": "One-way ANOVA",
+  "set": 1,
+  "key": "F",
+  "ours": 2.1179511,
+  "ref": 2.1179511,
+  "absDiff": 4.440892098500626e-16,
+  "ok": true
+ },
+ {
+  "tool": "One-way ANOVA",
+  "set": 1,
+  "key": "p",
+  "ours": 0.1363355,
+  "ref": 0.1363355,
+  "absDiff": 1.6608936448392342e-13,
+  "ok": true
+ },
+ {
+  "tool": "One-way ANOVA",
+  "set": 1,
+  "key": "eta2",
+  "ours": 0.11375855,
+  "ref": 0.11375855,
+  "absDiff": 1.5265566588595902e-16,
+  "ok": true
+ },
+ {
+  "tool": "One-way ANOVA",
+  "set": 2,
+  "key": "F",
+  "ours": 4.688286,
+  "ref": 4.688286,
+  "absDiff": 4.440892098500626e-15,
+  "ok": true
+ },
+ {
+  "tool": "One-way ANOVA",
+  "set": 2,
+  "key": "p",
+  "ours": 0.0056788008,
+  "ref": 0.0056788008,
+  "absDiff": 2.316857296291719e-11,
+  "ok": true
+ },
+ {
+  "tool": "One-way ANOVA",
+  "set": 2,
+  "key": "eta2",
+  "ours": 0.2128947,
+  "ref": 0.2128947,
+  "absDiff": 2.7755575615628914e-17,
+  "ok": true
+ },
+ {
+  "tool": "One-way ANOVA",
+  "set": 3,
+  "key": "F",
+  "ours": 5.2525874,
+  "ref": 5.2525874,
+  "absDiff": 1.7763568394002505e-15,
+  "ok": true
+ },
+ {
+  "tool": "One-way ANOVA",
+  "set": 3,
+  "key": "p",
+  "ours": 0.0095515348,
+  "ref": 0.0095515348,
+  "absDiff": 1.4094628242311558e-14,
+  "ok": true
+ },
+ {
+  "tool": "One-way ANOVA",
+  "set": 3,
+  "key": "eta2",
+  "ours": 0.21220357,
+  "ref": 0.21220357,
+  "absDiff": 8.326672684688674e-17,
+  "ok": true
+ },
+ {
+  "tool": "Pearson",
+  "set": 1,
+  "key": "r",
+  "ours": 0.2749095,
+  "ref": 0.2749095,
+  "absDiff": 5.551115123125783e-17,
+  "ok": true
+ },
+ {
+  "tool": "Pearson",
+  "set": 1,
+  "key": "p",
+  "ours": 0.18352765,
+  "ref": 0.18352765,
+  "absDiff": 4.155980282138927e-10,
+  "ok": true
+ },
+ {
+  "tool": "Pearson",
+  "set": 1,
+  "key": "ciLow",
+  "ours": -0.13487189,
+  "ref": -0.13487189,
+  "absDiff": 1.6653345369377348e-16,
+  "ok": true
+ },
+ {
+  "tool": "Pearson",
+  "set": 1,
+  "key": "ciHigh",
+  "ours": 0.60438855,
+  "ref": 0.60438855,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Pearson",
+  "set": 2,
+  "key": "r",
+  "ours": 0.54867449,
+  "ref": 0.54867449,
+  "absDiff": 2.220446049250313e-16,
+  "ok": true
+ },
+ {
+  "tool": "Pearson",
+  "set": 2,
+  "key": "p",
+  "ours": 0.00064301321,
+  "ref": 0.00064301321,
+  "absDiff": 1.4304540624926476e-13,
+  "ok": true
+ },
+ {
+  "tool": "Pearson",
+  "set": 2,
+  "key": "ciLow",
+  "ours": 0.26363132,
+  "ref": 0.26363132,
+  "absDiff": 2.7755575615628914e-16,
+  "ok": true
+ },
+ {
+  "tool": "Pearson",
+  "set": 2,
+  "key": "ciHigh",
+  "ours": 0.74559378,
+  "ref": 0.74559378,
+  "absDiff": 3.3306690738754696e-16,
+  "ok": true
+ },
+ {
+  "tool": "Pearson",
+  "set": 3,
+  "key": "r",
+  "ours": 0.459831,
+  "ref": 0.459831,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Pearson",
+  "set": 3,
+  "key": "p",
+  "ours": 0.0014834734,
+  "ref": 0.0014834734,
+  "absDiff": 5.4069205709939006e-12,
+  "ok": true
+ },
+ {
+  "tool": "Pearson",
+  "set": 3,
+  "key": "ciLow",
+  "ours": 0.19224563,
+  "ref": 0.19224563,
+  "absDiff": 1.3877787807814457e-16,
+  "ok": true
+ },
+ {
+  "tool": "Pearson",
+  "set": 3,
+  "key": "ciHigh",
+  "ours": 0.66377167,
+  "ref": 0.66377167,
+  "absDiff": 2.220446049250313e-16,
+  "ok": true
+ },
+ {
+  "tool": "Chi-square",
+  "set": 1,
+  "key": "chi2",
+  "ours": 1.0989011,
+  "ref": 1.0989011,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Chi-square",
+  "set": 1,
+  "key": "p",
+  "ours": 0.29450739,
+  "ref": 0.29450739,
+  "absDiff": 3.341771304121721e-14,
+  "ok": true
+ },
+ {
+  "tool": "Chi-square",
+  "set": 1,
+  "key": "df",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Chi-square",
+  "set": 1,
+  "key": "cramerV",
+  "ours": 0.10482848,
+  "ref": 0.10482848,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Chi-square",
+  "set": 2,
+  "key": "chi2",
+  "ours": 16.369048,
+  "ref": 16.369048,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Chi-square",
+  "set": 2,
+  "key": "p",
+  "ours": 0.00027893722,
+  "ref": 0.00027893722,
+  "absDiff": 3.8272336688738307e-17,
+  "ok": true
+ },
+ {
+  "tool": "Chi-square",
+  "set": 2,
+  "key": "df",
+  "ours": 2,
+  "ref": 2,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Chi-square",
+  "set": 2,
+  "key": "cramerV",
+  "ours": 0.38575837,
+  "ref": 0.38575837,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Chi-square",
+  "set": 3,
+  "key": "chi2",
+  "ours": 8.917181,
+  "ref": 8.917181,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Chi-square",
+  "set": 3,
+  "key": "p",
+  "ours": 0.1782896,
+  "ref": 0.1782896,
+  "absDiff": 2.220446049250313e-16,
+  "ok": true
+ },
+ {
+  "tool": "Chi-square",
+  "set": 3,
+  "key": "df",
+  "ours": 6,
+  "ref": 6,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Chi-square",
+  "set": 3,
+  "key": "cramerV",
+  "ours": 0.19605133,
+  "ref": 0.19605133,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's d",
+  "set": 1,
+  "key": "d",
+  "ours": 0.49975217,
+  "ref": 0.49975217,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's d",
+  "set": 1,
+  "key": "g",
+  "ours": 0.49302905,
+  "ref": 0.49302905,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's d",
+  "set": 2,
+  "key": "d",
+  "ours": 0.55037821,
+  "ref": 0.55037821,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's d",
+  "set": 2,
+  "key": "g",
+  "ours": 0.54592772,
+  "ref": 0.54592772,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's d",
+  "set": 3,
+  "key": "d",
+  "ours": 0.1166265,
+  "ref": 0.1166265,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's d",
+  "set": 3,
+  "key": "g",
+  "ours": 0.11309237,
+  "ref": 0.11309237,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Power analysis",
+  "set": 1,
+  "key": "nPerGroup",
+  "ours": 64,
+  "ref": 64,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Power analysis",
+  "set": 2,
+  "key": "nPerGroup",
+  "ours": 235,
+  "ref": 235,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Power analysis",
+  "set": 3,
+  "key": "nPerGroup",
+  "ours": 39,
+  "ref": 39,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Power analysis",
+  "set": 4,
+  "key": "nPerGroup",
+  "ours": 51,
+  "ref": 51,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 1,
+  "key": "mean",
+  "ours": 5.76925,
+  "ref": 5.76925,
+  "absDiff": 8.881784197001252e-16,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 1,
+  "key": "sd",
+  "ours": 4.9277047,
+  "ref": 4.9277047,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 1,
+  "key": "median",
+  "ours": 4.53,
+  "ref": 4.53,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 1,
+  "key": "q1",
+  "ours": 2.9225,
+  "ref": 2.9225,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 1,
+  "key": "q3",
+  "ours": 6.4825,
+  "ref": 6.4825,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 1,
+  "key": "skew",
+  "ours": 3.3609236,
+  "ref": 3.3609236,
+  "absDiff": 4.440892098500626e-16,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 1,
+  "key": "kurt",
+  "ours": 15.194219,
+  "ref": 15.194219,
+  "absDiff": 7.105427357601002e-15,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 2,
+  "key": "mean",
+  "ours": 9.1255,
+  "ref": 9.1255,
+  "absDiff": 1.7763568394002505e-15,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 2,
+  "key": "sd",
+  "ours": 5.8609537,
+  "ref": 5.8609537,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 2,
+  "key": "median",
+  "ours": 7.865,
+  "ref": 7.865,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 2,
+  "key": "q1",
+  "ours": 4.79,
+  "ref": 4.79,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 2,
+  "key": "q3",
+  "ours": 11.98,
+  "ref": 11.98,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 2,
+  "key": "skew",
+  "ours": 1.0840449,
+  "ref": 1.0840449,
+  "absDiff": 4.440892098500626e-16,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 2,
+  "key": "kurt",
+  "ours": 1.0494704,
+  "ref": 1.0494704,
+  "absDiff": 1.1102230246251565e-15,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 3,
+  "key": "mean",
+  "ours": 11.414875,
+  "ref": 11.414875,
+  "absDiff": 3.552713678800501e-15,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 3,
+  "key": "sd",
+  "ours": 6.7103495,
+  "ref": 6.7103495,
+  "absDiff": 8.881784197001252e-16,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 3,
+  "key": "median",
+  "ours": 10.555,
+  "ref": 10.555,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 3,
+  "key": "q1",
+  "ours": 6.46,
+  "ref": 6.46,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 3,
+  "key": "q3",
+  "ours": 14.4725,
+  "ref": 14.4725,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 3,
+  "key": "skew",
+  "ours": 1.2828373,
+  "ref": 1.2828373,
+  "absDiff": 1.1102230246251565e-15,
+  "ok": true
+ },
+ {
+  "tool": "Descriptive",
+  "set": 3,
+  "key": "kurt",
+  "ours": 2.6966459,
+  "ref": 2.6966459,
+  "absDiff": 3.1086244689504383e-15,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 1,
+  "key": "pair1.diff",
+  "ours": 2.313,
+  "ref": 2.313,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 1,
+  "key": "pair1.p",
+  "ours": 0.32055738,
+  "ref": 0.32055738,
+  "absDiff": 1.6799894808627869e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 1,
+  "key": "pair1.ciLow",
+  "ours": -1.586869,
+  "ref": -1.586869,
+  "absDiff": 7.693312653600515e-11,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 1,
+  "key": "pair1.ciHigh",
+  "ours": 6.212869,
+  "ref": 6.212869,
+  "absDiff": 7.693401471442485e-11,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 1,
+  "key": "pair1.p",
+  "ours": 0.32055738,
+  "ref": 0.32055738,
+  "absDiff": 1.6787682355356992e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 1,
+  "key": "pair2.diff",
+  "ours": 5.1708333,
+  "ref": 5.1708333,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 1,
+  "key": "pair2.p",
+  "ours": 0.0055580371,
+  "ref": 0.0055580371,
+  "absDiff": 2.3351320876940918e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 1,
+  "key": "pair2.ciLow",
+  "ours": 1.4181826,
+  "ref": 1.4181826,
+  "absDiff": 7.402833901437589e-11,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 1,
+  "key": "pair2.ciHigh",
+  "ours": 8.923484,
+  "ref": 8.923484,
+  "absDiff": 7.402789492516604e-11,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 1,
+  "key": "pair2.p",
+  "ours": 0.0055580371,
+  "ref": 0.0055580371,
+  "absDiff": 2.3350210653916292e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 1,
+  "key": "pair3.diff",
+  "ours": 2.8578333,
+  "ref": 2.8578333,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 1,
+  "key": "pair3.p",
+  "ours": 0.12839137,
+  "ref": 0.12839137,
+  "absDiff": 2.5687230120752247e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 1,
+  "key": "pair3.ciLow",
+  "ours": -0.66246506,
+  "ref": -0.66246506,
+  "absDiff": 6.944445019030354e-11,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 1,
+  "key": "pair3.ciHigh",
+  "ours": 6.3781317,
+  "ref": 6.3781317,
+  "absDiff": 6.944400610109369e-11,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 1,
+  "key": "pair3.p",
+  "ours": 0.12839137,
+  "ref": 0.12839137,
+  "absDiff": 2.5687230120752247e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair1.diff",
+  "ours": 4.1097778,
+  "ref": 4.1097778,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair1.p",
+  "ours": 0.17257566,
+  "ref": 0.17257566,
+  "absDiff": 1.1745937555929231e-11,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair1.ciLow",
+  "ours": -1.1561917,
+  "ref": -1.1561917,
+  "absDiff": 4.2082604068127694e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair1.ciHigh",
+  "ours": 9.3757472,
+  "ref": 9.3757472,
+  "absDiff": 4.2082604068127694e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 2,
+  "key": "pair1.p",
+  "ours": 0.17257566,
+  "ref": 0.17257566,
+  "absDiff": 1.1745049377509531e-11,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair2.diff",
+  "ours": 7.1392063,
+  "ref": 7.1392063,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair2.p",
+  "ours": 0.001968433,
+  "ref": 0.001968433,
+  "absDiff": 7.769451748629308e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair2.ciLow",
+  "ours": 2.2425296,
+  "ref": 2.2425296,
+  "absDiff": 3.913136481514812e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair2.ciHigh",
+  "ours": 12.035883,
+  "ref": 12.035883,
+  "absDiff": 3.913136481514812e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 2,
+  "key": "pair2.p",
+  "ours": 0.001968433,
+  "ref": 0.001968433,
+  "absDiff": 7.769451748629308e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair3.diff",
+  "ours": 1.1288889,
+  "ref": 1.1288889,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair3.p",
+  "ours": 0.94285583,
+  "ref": 0.94285583,
+  "absDiff": 2.0133894551577214e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair3.ciLow",
+  "ours": -4.2738818,
+  "ref": -4.2738818,
+  "absDiff": 4.317577406709461e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair3.ciHigh",
+  "ours": 6.5316596,
+  "ref": 6.5316596,
+  "absDiff": 4.317577406709461e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 2,
+  "key": "pair3.p",
+  "ours": 0.94285583,
+  "ref": 0.94285583,
+  "absDiff": 2.0129453659478713e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair4.diff",
+  "ours": 3.0294286,
+  "ref": 3.0294286,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair4.p",
+  "ours": 0.33017243,
+  "ref": 0.33017243,
+  "absDiff": 6.481593040064126e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair4.ciLow",
+  "ours": -1.7158793,
+  "ref": -1.7158793,
+  "absDiff": 3.7921754625358517e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair4.ciHigh",
+  "ours": 7.7747364,
+  "ref": 7.7747364,
+  "absDiff": 3.7921754625358517e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 2,
+  "key": "pair4.p",
+  "ours": 0.33017243,
+  "ref": 0.33017243,
+  "absDiff": 6.481593040064126e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair5.diff",
+  "ours": -2.9808889,
+  "ref": -2.9808889,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair5.p",
+  "ours": 0.4354698,
+  "ref": 0.4354698,
+  "absDiff": 5.2304827136140375e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair5.ciLow",
+  "ours": -8.2468584,
+  "ref": -8.2468584,
+  "absDiff": 4.2082604068127694e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair5.ciHigh",
+  "ours": 2.2850806,
+  "ref": 2.2850806,
+  "absDiff": 4.2082604068127694e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 2,
+  "key": "pair5.p",
+  "ours": 0.4354698,
+  "ref": 0.4354698,
+  "absDiff": 5.2304827136140375e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair6.diff",
+  "ours": -6.0103175,
+  "ref": -6.0103175,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair6.p",
+  "ours": 0.01094276,
+  "ref": 0.01094276,
+  "absDiff": 8.51008152835675e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair6.ciLow",
+  "ours": -10.906994,
+  "ref": -10.906994,
+  "absDiff": 3.913136481514812e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 2,
+  "key": "pair6.ciHigh",
+  "ours": -1.1136407,
+  "ref": -1.1136407,
+  "absDiff": 3.913136481514812e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 2,
+  "key": "pair6.p",
+  "ours": 0.01094276,
+  "ref": 0.01094276,
+  "absDiff": 8.51008152835675e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 3,
+  "key": "pair1.diff",
+  "ours": 4.712,
+  "ref": 4.712,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 3,
+  "key": "pair1.p",
+  "ours": 0.049682555,
+  "ref": 0.049682555,
+  "absDiff": 5.440758954478042e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 3,
+  "key": "pair1.ciLow",
+  "ours": 0.005513872,
+  "ref": 0.0055138722,
+  "absDiff": 2.0035439973753455e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 3,
+  "key": "pair1.ciHigh",
+  "ours": 9.4184861,
+  "ref": 9.4184861,
+  "absDiff": 2.0035351155911485e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 3,
+  "key": "pair1.p",
+  "ours": 0.049682555,
+  "ref": 0.049682555,
+  "absDiff": 5.440758954478042e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 3,
+  "key": "pair2.diff",
+  "ours": 5.2535,
+  "ref": 5.2535,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 3,
+  "key": "pair2.p",
+  "ours": 0.012510301,
+  "ref": 0.012510301,
+  "absDiff": 5.423661519898815e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 3,
+  "key": "pair2.ciLow",
+  "ours": 1.0111307,
+  "ref": 1.0111307,
+  "absDiff": 1.8059598261288556e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 3,
+  "key": "pair2.ciHigh",
+  "ours": 9.4958693,
+  "ref": 9.4958693,
+  "absDiff": 1.8059687079130526e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 3,
+  "key": "pair2.p",
+  "ours": 0.012510301,
+  "ref": 0.012510301,
+  "absDiff": 5.423661519898815e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 3,
+  "key": "pair3.diff",
+  "ours": 0.5415,
+  "ref": 0.5415,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 3,
+  "key": "pair3.p",
+  "ours": 0.94744769,
+  "ref": 0.94744769,
+  "absDiff": 2.948752353404416e-13,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 3,
+  "key": "pair3.ciLow",
+  "ours": -3.7008693,
+  "ref": -3.7008693,
+  "absDiff": 1.8059598261288556e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 3,
+  "key": "pair3.ciHigh",
+  "ours": 4.7838693,
+  "ref": 4.7838693,
+  "absDiff": 1.8059598261288556e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 3,
+  "key": "pair3.p",
+  "ours": 0.94744769,
+  "ref": 0.94744769,
+  "absDiff": 2.948752353404416e-13,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair1.diff",
+  "ours": 2.8410909,
+  "ref": 2.8410909,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair1.p",
+  "ours": 0.39132652,
+  "ref": 0.39132652,
+  "absDiff": 7.286060643707515e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair1.ciLow",
+  "ours": -1.9116352,
+  "ref": -1.9116352,
+  "absDiff": 5.809015490854108e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair1.ciHigh",
+  "ours": 7.593817,
+  "ref": 7.593817,
+  "absDiff": 5.809015490854108e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 4,
+  "key": "pair1.p",
+  "ours": 0.39132652,
+  "ref": 0.39132652,
+  "absDiff": 7.287059844429677e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair2.diff",
+  "ours": 5.0790909,
+  "ref": 5.0790909,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair2.p",
+  "ours": 0.011232092,
+  "ref": 0.011232092,
+  "absDiff": 1.4299450512567091e-11,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair2.ciLow",
+  "ours": 0.91619183,
+  "ref": 0.91619183,
+  "absDiff": 5.088089949367713e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair2.ciHigh",
+  "ours": 9.24199,
+  "ref": 9.24199,
+  "absDiff": 5.088089949367713e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 4,
+  "key": "pair2.p",
+  "ours": 0.011232092,
+  "ref": 0.011232092,
+  "absDiff": 1.4299450512567091e-11,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair3.diff",
+  "ours": 1.5213131,
+  "ref": 1.5213131,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair3.p",
+  "ours": 0.83954074,
+  "ref": 0.83954074,
+  "absDiff": 3.3710811919718253e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair3.ciLow",
+  "ours": -3.3677639,
+  "ref": -3.3677639,
+  "absDiff": 5.97567328952664e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair3.ciHigh",
+  "ours": 6.4103902,
+  "ref": 6.4103902,
+  "absDiff": 5.97567328952664e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 4,
+  "key": "pair3.p",
+  "ours": 0.83954074,
+  "ref": 0.83954074,
+  "absDiff": 3.371858348089063e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair4.diff",
+  "ours": 2.238,
+  "ref": 2.238,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair4.p",
+  "ours": 0.5104698,
+  "ref": 0.5104698,
+  "absDiff": 6.044498235269202e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair4.ciLow",
+  "ours": -2.0521477,
+  "ref": -2.0521477,
+  "absDiff": 5.243627754225599e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair4.ciHigh",
+  "ours": 6.5281477,
+  "ref": 6.5281477,
+  "absDiff": 5.243627754225599e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 4,
+  "key": "pair4.p",
+  "ours": 0.5104698,
+  "ref": 0.5104698,
+  "absDiff": 6.043165967639652e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair5.diff",
+  "ours": -1.3197778,
+  "ref": -1.3197778,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair5.p",
+  "ours": 0.8945461,
+  "ref": 0.8945461,
+  "absDiff": 2.8883562208648073e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair5.ciLow",
+  "ours": -6.3176486,
+  "ref": -6.3176486,
+  "absDiff": 6.108642480739945e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair5.ciHigh",
+  "ours": 3.678093,
+  "ref": 3.678093,
+  "absDiff": 6.108642480739945e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 4,
+  "key": "pair5.p",
+  "ours": 0.8945461,
+  "ref": 0.8945461,
+  "absDiff": 2.8883562208648073e-12,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair6.diff",
+  "ours": -3.5577778,
+  "ref": -3.5577778,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair6.p",
+  "ours": 0.15680812,
+  "ref": 0.15680812,
+  "absDiff": 1.4237278023188082e-11,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair6.ciLow",
+  "ours": -7.9985025,
+  "ref": -7.9985025,
+  "absDiff": 5.427658322787465e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD",
+  "set": 4,
+  "key": "pair6.ciHigh",
+  "ours": 0.88294696,
+  "ref": 0.88294696,
+  "absDiff": 5.427658322787465e-10,
+  "ok": true
+ },
+ {
+  "tool": "Tukey HSD (pingouin)",
+  "set": 4,
+  "key": "pair6.p",
+  "ours": 0.15680812,
+  "ref": 0.15680812,
+  "absDiff": 1.4236611889373307e-11,
+  "ok": true
+ },
+ {
+  "tool": "Mann-Whitney U",
+  "set": 1,
+  "key": "U1",
+  "ours": 49,
+  "ref": 49,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Mann-Whitney U",
+  "set": 1,
+  "key": "p",
+  "ours": 0.46699627,
+  "ref": 0.46699627,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Mann-Whitney U",
+  "set": 2,
+  "key": "U1",
+  "ours": 60.5,
+  "ref": 60.5,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Mann-Whitney U",
+  "set": 2,
+  "key": "p",
+  "ours": 0.018426284,
+  "ref": 0.018426284,
+  "absDiff": 5.898059818321144e-17,
+  "ok": true
+ },
+ {
+  "tool": "Mann-Whitney U",
+  "set": 3,
+  "key": "U1",
+  "ours": 165.5,
+  "ref": 165.5,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Mann-Whitney U",
+  "set": 3,
+  "key": "p",
+  "ours": 0.35029514,
+  "ref": 0.35029514,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Wilcoxon signed-rank",
+  "set": 1,
+  "key": "T",
+  "ours": 16.5,
+  "ref": 16.5,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Wilcoxon signed-rank",
+  "set": 1,
+  "key": "p",
+  "ours": 0.041747551,
+  "ref": 0.041747551,
+  "absDiff": 6.938893903907228e-17,
+  "ok": true
+ },
+ {
+  "tool": "Wilcoxon signed-rank",
+  "set": 2,
+  "key": "T",
+  "ours": 31,
+  "ref": 31,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Wilcoxon signed-rank",
+  "set": 2,
+  "key": "p",
+  "ours": 0.0054999524,
+  "ref": 0.0054999524,
+  "absDiff": 1.3704315460216776e-16,
+  "ok": true
+ },
+ {
+  "tool": "Wilcoxon signed-rank",
+  "set": 3,
+  "key": "T",
+  "ours": 27,
+  "ref": 27,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Wilcoxon signed-rank",
+  "set": 3,
+  "key": "p",
+  "ours": 0.00025869075,
+  "ref": 0.00025869075,
+  "absDiff": 4.298861613905025e-17,
+  "ok": true
+ },
+ {
+  "tool": "Kruskal-Wallis",
+  "set": 1,
+  "key": "H",
+  "ours": 1.3209247,
+  "ref": 1.3209247,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Kruskal-Wallis",
+  "set": 1,
+  "key": "p",
+  "ours": 0.51661241,
+  "ref": 0.51661241,
+  "absDiff": 2.220446049250313e-16,
+  "ok": true
+ },
+ {
+  "tool": "Dunn post hoc (Bonferroni)",
+  "set": 1,
+  "key": "pair1.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Dunn post hoc (Bonferroni)",
+  "set": 1,
+  "key": "pair2.pAdj",
+  "ours": 0.84249433,
+  "ref": 0.84249433,
+  "absDiff": 3.3306690738754696e-16,
+  "ok": true
+ },
+ {
+  "tool": "Dunn post hoc (Bonferroni)",
+  "set": 1,
+  "key": "pair3.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Kruskal-Wallis",
+  "set": 2,
+  "key": "H",
+  "ours": 7.6841874,
+  "ref": 7.6841874,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Kruskal-Wallis",
+  "set": 2,
+  "key": "p",
+  "ours": 0.053010049,
+  "ref": 0.053010049,
+  "absDiff": 3.400058012914542e-16,
+  "ok": true
+ },
+ {
+  "tool": "Dunn post hoc (Bonferroni)",
+  "set": 2,
+  "key": "pair1.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Dunn post hoc (Bonferroni)",
+  "set": 2,
+  "key": "pair2.pAdj",
+  "ours": 0.66324304,
+  "ref": 0.66324304,
+  "absDiff": 2.220446049250313e-16,
+  "ok": true
+ },
+ {
+  "tool": "Dunn post hoc (Bonferroni)",
+  "set": 2,
+  "key": "pair3.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Dunn post hoc (Bonferroni)",
+  "set": 2,
+  "key": "pair4.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Dunn post hoc (Bonferroni)",
+  "set": 2,
+  "key": "pair5.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Dunn post hoc (Bonferroni)",
+  "set": 2,
+  "key": "pair6.pAdj",
+  "ours": 0.035216608,
+  "ref": 0.035216608,
+  "absDiff": 2.636779683484747e-16,
+  "ok": true
+ },
+ {
+  "tool": "Kruskal-Wallis",
+  "set": 3,
+  "key": "H",
+  "ours": 0.37704336,
+  "ref": 0.37704336,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Kruskal-Wallis",
+  "set": 3,
+  "key": "p",
+  "ours": 0.82818255,
+  "ref": 0.82818255,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Dunn post hoc (Bonferroni)",
+  "set": 3,
+  "key": "pair1.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Dunn post hoc (Bonferroni)",
+  "set": 3,
+  "key": "pair2.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Dunn post hoc (Bonferroni)",
+  "set": 3,
+  "key": "pair3.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Spearman",
+  "set": 1,
+  "key": "rho",
+  "ours": 0.77142857,
+  "ref": 0.77142857,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Spearman",
+  "set": 1,
+  "key": "p",
+  "ours": 0.000068124694,
+  "ref": 0.000068124694,
+  "absDiff": 3.5275872934531494e-16,
+  "ok": true
+ },
+ {
+  "tool": "Spearman",
+  "set": 2,
+  "key": "rho",
+  "ours": 0.67341491,
+  "ref": 0.67341491,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Spearman",
+  "set": 2,
+  "key": "p",
+  "ours": 0.000045346962,
+  "ref": 0.000045346962,
+  "absDiff": 2.791262230031344e-14,
+  "ok": true
+ },
+ {
+  "tool": "Spearman",
+  "set": 3,
+  "key": "rho",
+  "ours": 0.76585366,
+  "ref": 0.76585366,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Spearman",
+  "set": 3,
+  "key": "p",
+  "ours": 8.5130842e-9,
+  "ref": 8.5130843e-9,
+  "absDiff": 3.597788821638769e-17,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 1,
+  "key": "R2",
+  "ours": 0.19603931,
+  "ref": 0.19603931,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 1,
+  "key": "adjR2",
+  "ours": 0.17488245,
+  "ref": 0.17488245,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 1,
+  "key": "F",
+  "ours": 9.2659926,
+  "ref": 9.2659926,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 1,
+  "key": "pF",
+  "ours": 0.0042229034,
+  "ref": 0.0042229034,
+  "absDiff": 6.71543055538737e-11,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 1,
+  "key": "b0",
+  "ours": 0.073177875,
+  "ref": 0.073177875,
+  "absDiff": 2.7755575615628914e-17,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 1,
+  "key": "se0",
+  "ours": 0.13602633,
+  "ref": 0.13602633,
+  "absDiff": 2.7755575615628914e-17,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 1,
+  "key": "p0",
+  "ours": 0.5937359,
+  "ref": 0.59373591,
+  "absDiff": 8.260059192188862e-9,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 1,
+  "key": "b1",
+  "ours": 0.46733257,
+  "ref": 0.46733257,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 1,
+  "key": "se1",
+  "ours": 0.15352534,
+  "ref": 0.15352534,
+  "absDiff": 5.551115123125783e-17,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 1,
+  "key": "p1",
+  "ours": 0.0042229034,
+  "ref": 0.0042229034,
+  "absDiff": 2.35502580978042e-11,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 1,
+  "key": "vif1",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "R2",
+  "ours": 0.59054631,
+  "ref": 0.59054631,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "adjR2",
+  "ours": 0.57312275,
+  "ref": 0.57312275,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "F",
+  "ours": 33.893548,
+  "ref": 33.893548,
+  "absDiff": 1.4210854715202004e-14,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "pF",
+  "ours": 7.7057094e-10,
+  "ref": 7.7057091e-10,
+  "absDiff": 2.5739350789876582e-17,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "b0",
+  "ours": -0.31194797,
+  "ref": -0.31194797,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "se0",
+  "ours": 0.15611501,
+  "ref": 0.15611501,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "p0",
+  "ours": 0.051499981,
+  "ref": 0.051499981,
+  "absDiff": 4.579105150614993e-11,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "b1",
+  "ours": 0.68716363,
+  "ref": 0.68716363,
+  "absDiff": 2.220446049250313e-16,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "se1",
+  "ours": 0.12434026,
+  "ref": 0.12434026,
+  "absDiff": 5.551115123125783e-17,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "p1",
+  "ours": 0.0000013910647,
+  "ref": 0.0000013910647,
+  "absDiff": 2.977807853543537e-15,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "vif1",
+  "ours": 1.006706,
+  "ref": 1.006706,
+  "absDiff": 4.440892098500626e-16,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "b2",
+  "ours": 0.833275,
+  "ref": 0.833275,
+  "absDiff": 4.440892098500626e-16,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "se2",
+  "ours": 0.1479677,
+  "ref": 0.1479677,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "p2",
+  "ours": 9.6792348e-7,
+  "ref": 9.6792348e-7,
+  "absDiff": 1.5439993965841612e-15,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 2,
+  "key": "vif2",
+  "ours": 1.006706,
+  "ref": 1.006706,
+  "absDiff": 2.220446049250313e-16,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "R2",
+  "ours": 0.7310789,
+  "ref": 0.7310789,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "adjR2",
+  "ours": 0.71667241,
+  "ref": 0.71667241,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "F",
+  "ours": 50.746506,
+  "ref": 50.746506,
+  "absDiff": 2.1316282072803006e-14,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "pF",
+  "ours": 5.5511151e-16,
+  "ref": 5.5717297e-16,
+  "absDiff": 2.061456806037693e-18,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "b0",
+  "ours": -0.014812794,
+  "ref": -0.014812794,
+  "absDiff": 5.551115123125783e-17,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "se0",
+  "ours": 0.13356317,
+  "ref": 0.13356317,
+  "absDiff": 2.7755575615628914e-17,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "p0",
+  "ours": 0.91208837,
+  "ref": 0.91208838,
+  "absDiff": 1.9251901739458788e-8,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "b1",
+  "ours": 0.30967182,
+  "ref": 0.30967182,
+  "absDiff": 5.551115123125783e-17,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "se1",
+  "ours": 0.1179345,
+  "ref": 0.1179345,
+  "absDiff": 1.3877787807814457e-17,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "p1",
+  "ours": 0.011126336,
+  "ref": 0.011126336,
+  "absDiff": 6.582918932185322e-11,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "vif1",
+  "ours": 1.0175137,
+  "ref": 1.0175137,
+  "absDiff": 6.661338147750939e-16,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "b2",
+  "ours": 0.9673934,
+  "ref": 0.9673934,
+  "absDiff": 4.440892098500626e-16,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "se2",
+  "ours": 0.13659711,
+  "ref": 0.13659711,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "p2",
+  "ours": 2.5323661e-9,
+  "ref": 2.5323661e-9,
+  "absDiff": 1.2199590546177073e-17,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "vif2",
+  "ours": 1.0158489,
+  "ref": 1.0158489,
+  "absDiff": 4.440892098500626e-16,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "b3",
+  "ours": 1.4095194,
+  "ref": 1.4095194,
+  "absDiff": 2.220446049250313e-16,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "se3",
+  "ours": 0.14157737,
+  "ref": 0.14157737,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "p3",
+  "ours": 5.3734794e-14,
+  "ref": 5.3667943e-14,
+  "absDiff": 6.685161919810908e-17,
+  "ok": true
+ },
+ {
+  "tool": "Linear regression",
+  "set": 3,
+  "key": "vif3",
+  "ours": 1.0018932,
+  "ref": 1.0018932,
+  "absDiff": 4.440892098500626e-16,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 1,
+  "key": "kappa",
+  "ours": 0.73684211,
+  "ref": 0.73684211,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 1,
+  "key": "se",
+  "ours": 0.10972467,
+  "ref": 0.10972467,
+  "absDiff": 2.7755575615628914e-17,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 1,
+  "key": "se0",
+  "ours": 0.15789474,
+  "ref": 0.15789474,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 1,
+  "key": "z",
+  "ours": 4.6666667,
+  "ref": 4.6666667,
+  "absDiff": 3.552713678800501e-15,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 1,
+  "key": "p",
+  "ours": 0.0000030612535,
+  "ref": 0.0000030612535,
+  "absDiff": 1.2639383287281307e-16,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 2,
+  "key": "kappa",
+  "ours": 0.75232198,
+  "ref": 0.75232198,
+  "absDiff": 2.220446049250313e-16,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 2,
+  "key": "se",
+  "ours": 0.080868541,
+  "ref": 0.080868541,
+  "absDiff": 5.551115123125783e-17,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 2,
+  "key": "se0",
+  "ours": 0.10117067,
+  "ref": 0.10117067,
+  "absDiff": 1.3877787807814457e-17,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 2,
+  "key": "z",
+  "ours": 7.4361667,
+  "ref": 7.4361667,
+  "absDiff": 2.6645352591003757e-15,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 2,
+  "key": "p",
+  "ours": 1.0369483e-13,
+  "ref": 1.0364906e-13,
+  "absDiff": 4.576606899645284e-17,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 3,
+  "key": "kappa",
+  "ours": 0.63705104,
+  "ref": 0.63705104,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 3,
+  "key": "se",
+  "ours": 0.075328867,
+  "ref": 0.075328867,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 3,
+  "key": "se0",
+  "ours": 0.07486244,
+  "ref": 0.07486244,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 3,
+  "key": "z",
+  "ours": 8.5096217,
+  "ref": 8.5096217,
+  "absDiff": 1.7763568394002505e-15,
+  "ok": true
+ },
+ {
+  "tool": "Cohen's kappa",
+  "set": 3,
+  "key": "p",
+  "ours": 0,
+  "ref": 1.7450178e-17,
+  "absDiff": 1.7450177624292105e-17,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 1,
+  "key": "ssc",
+  "ours": 1067.8,
+  "ref": 1067.8,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 1,
+  "key": "sse",
+  "ours": 50.7,
+  "ref": 50.7,
+  "absDiff": 2.8421709430404007e-13,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 1,
+  "key": "F",
+  "ours": 189.5503,
+  "ref": 189.5503,
+  "absDiff": 1.0800249583553523e-12,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 1,
+  "key": "p",
+  "ours": 0,
+  "ref": 3.0272888e-18,
+  "absDiff": 3.0272887529260274e-18,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 1,
+  "key": "ng2",
+  "ours": 0.71683673,
+  "ref": 0.71683673,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 1,
+  "key": "gg",
+  "ours": 0.74983591,
+  "ref": 0.74983591,
+  "absDiff": 3.3306690738754696e-16,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 1,
+  "key": "hf",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 1,
+  "key": "W",
+  "ours": 0.42191435,
+  "ref": 0.42191435,
+  "absDiff": 8.881784197001252e-16,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 1,
+  "key": "chi",
+  "ours": 6.6639144,
+  "ref": 6.6639144,
+  "absDiff": 1.509903313490213e-14,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 1,
+  "key": "mp",
+  "ours": 0.25021512,
+  "ref": 0.25021512,
+  "absDiff": 2.0539125955565396e-15,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 1,
+  "key": "pGG",
+  "ours": 3.5527137e-14,
+  "ref": 3.5550831e-14,
+  "absDiff": 2.3693821721165417e-17,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 1,
+  "key": "pair1.t",
+  "ours": -6.1428571,
+  "ref": -6.1428571,
+  "absDiff": 8.881784197001252e-16,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 1,
+  "key": "pair1.pAdj",
+  "ours": 0.0010210923,
+  "ref": 0.0010210923,
+  "absDiff": 1.3176092161781838e-14,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 1,
+  "key": "pair2.t",
+  "ours": -14.613355,
+  "ref": -14.613355,
+  "absDiff": 1.7763568394002505e-15,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 1,
+  "key": "pair2.pAdj",
+  "ours": 8.490036e-7,
+  "ref": 8.490036e-7,
+  "absDiff": 5.273644070264219e-16,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 1,
+  "key": "pair3.t",
+  "ours": -35.500207,
+  "ref": -35.500207,
+  "absDiff": 1.4210854715202004e-14,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 1,
+  "key": "pair3.pAdj",
+  "ours": 3.3136027e-10,
+  "ref": 3.3136055e-10,
+  "absDiff": 2.7657303679235106e-16,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 1,
+  "key": "pair4.t",
+  "ours": -7.855844,
+  "ref": -7.855844,
+  "absDiff": 8.881784197001252e-16,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 1,
+  "key": "pair4.pAdj",
+  "ours": 0.00015352946,
+  "ref": 0.00015352946,
+  "absDiff": 3.2225199071700406e-16,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 1,
+  "key": "pair5.t",
+  "ours": -16.319053,
+  "ref": -16.319053,
+  "absDiff": 3.552713678800501e-15,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 1,
+  "key": "pair5.pAdj",
+  "ours": 3.2486572e-7,
+  "ref": 3.2486572e-7,
+  "absDiff": 3.5972049313879803e-16,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 1,
+  "key": "pair6.t",
+  "ours": -6.5670247,
+  "ref": -6.5670247,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 1,
+  "key": "pair6.pAdj",
+  "ours": 0.00061873096,
+  "ref": 0.00061873096,
+  "absDiff": 4.22144957878956e-15,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 2,
+  "key": "ssc",
+  "ours": 38.617222,
+  "ref": 38.617222,
+  "absDiff": 5.684341886080802e-14,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 2,
+  "key": "sse",
+  "ours": 290.52944,
+  "ref": 290.52944,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 2,
+  "key": "F",
+  "ours": 1.4621218,
+  "ref": 1.4621218,
+  "absDiff": 1.9984014443252818e-15,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 2,
+  "key": "p",
+  "ours": 0.25340058,
+  "ref": 0.25340059,
+  "absDiff": 2.064777404608975e-9,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 2,
+  "key": "ng2",
+  "ours": 0.088669454,
+  "ref": 0.088669454,
+  "absDiff": 1.249000902703301e-16,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 2,
+  "key": "gg",
+  "ours": 0.86104846,
+  "ref": 0.86104846,
+  "absDiff": 3.3306690738754696e-16,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 2,
+  "key": "hf",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 2,
+  "key": "W",
+  "ours": 0.83862518,
+  "ref": 0.83862518,
+  "absDiff": 2.220446049250313e-16,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 2,
+  "key": "chi",
+  "ours": 1.7599142,
+  "ref": 1.7599142,
+  "absDiff": 2.4424906541753444e-15,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 2,
+  "key": "mp",
+  "ours": 0.41480071,
+  "ref": 0.41480071,
+  "absDiff": 3.3306690738754696e-16,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 2,
+  "key": "pGG",
+  "ours": 0.25514653,
+  "ref": 0.25514653,
+  "absDiff": 4.644151729849e-10,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 2,
+  "key": "pair1.t",
+  "ours": -0.6195916,
+  "ref": -0.6195916,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 2,
+  "key": "pair1.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 2,
+  "key": "pair2.t",
+  "ours": -2.103661,
+  "ref": -2.103661,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 2,
+  "key": "pair2.pAdj",
+  "ours": 0.17767105,
+  "ref": 0.17767105,
+  "absDiff": 3.5840769241346493e-10,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 2,
+  "key": "pair3.t",
+  "ours": -0.9214777,
+  "ref": -0.9214777,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 2,
+  "key": "pair3.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 3,
+  "key": "ssc",
+  "ours": 359.75439,
+  "ref": 359.75439,
+  "absDiff": 2.2737367544323206e-13,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 3,
+  "key": "sse",
+  "ours": 500.61589,
+  "ref": 500.61589,
+  "absDiff": 1.1937117960769683e-12,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 3,
+  "key": "F",
+  "ours": 10.06073,
+  "ref": 10.06073,
+  "absDiff": 3.019806626980426e-14,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 3,
+  "key": "p",
+  "ours": 0.0000033037863,
+  "ref": 0.0000033037863,
+  "absDiff": 5.04831636563563e-18,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 3,
+  "key": "ng2",
+  "ours": 0.2674037,
+  "ref": 0.2674037,
+  "absDiff": 3.885780586188048e-16,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 3,
+  "key": "gg",
+  "ours": 0.58666973,
+  "ref": 0.58666973,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 3,
+  "key": "hf",
+  "ours": 0.71224725,
+  "ref": 0.71224725,
+  "absDiff": 3.3306690738754696e-16,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 3,
+  "key": "W",
+  "ours": 0.26875457,
+  "ref": 0.26875457,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 3,
+  "key": "chi",
+  "ours": 16.314962,
+  "ref": 16.314962,
+  "absDiff": 3.552713678800501e-15,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 3,
+  "key": "mp",
+  "ours": 0.062688547,
+  "ref": 0.062688547,
+  "absDiff": 1.5265566588595902e-16,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 3,
+  "key": "pGG",
+  "ours": 0.00021068457,
+  "ref": 0.00021068457,
+  "absDiff": 2.009875826967239e-13,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair1.t",
+  "ours": -0.97306244,
+  "ref": -0.97306244,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair1.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair2.t",
+  "ours": -4.1886023,
+  "ref": -4.1886023,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair2.pAdj",
+  "ours": 0.0091050153,
+  "ref": 0.0091050153,
+  "absDiff": 1.3536741172437416e-13,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair3.t",
+  "ours": -2.5327705,
+  "ref": -2.5327705,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair3.pAdj",
+  "ours": 0.23902383,
+  "ref": 0.23902383,
+  "absDiff": 9.008362389373303e-10,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair4.t",
+  "ours": -4.6380147,
+  "ref": -4.6380147,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair4.pAdj",
+  "ours": 0.0038371322,
+  "ref": 0.0038371322,
+  "absDiff": 8.378714388967978e-15,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair5.t",
+  "ours": -2.0180545,
+  "ref": -2.0180545,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair5.pAdj",
+  "ours": 0.63171225,
+  "ref": 0.63171225,
+  "absDiff": 5.39195355031552e-11,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair6.t",
+  "ours": -1.5785276,
+  "ref": -1.5785276,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair6.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair7.t",
+  "ours": -4.425989,
+  "ref": -4.425989,
+  "absDiff": 8.881784197001252e-16,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair7.pAdj",
+  "ours": 0.0057532706,
+  "ref": 0.0057532706,
+  "absDiff": 3.5454278402013983e-14,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair8.t",
+  "ours": 0.78219272,
+  "ref": 0.78219272,
+  "absDiff": 1.1102230246251565e-16,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair8.pAdj",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair9.t",
+  "ours": -2.2731936,
+  "ref": -2.2731936,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair9.pAdj",
+  "ours": 0.39294885,
+  "ref": 0.39294885,
+  "absDiff": 1.1029399615836155e-11,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair10.t",
+  "ours": -3.0246958,
+  "ref": -3.0246958,
+  "absDiff": 4.440892098500626e-16,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 3,
+  "key": "pair10.pAdj",
+  "ours": 0.090950984,
+  "ref": 0.090950984,
+  "absDiff": 6.108655248304729e-11,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 4,
+  "key": "ssc",
+  "ours": 5.4289,
+  "ref": 5.4289,
+  "absDiff": 7.993605777301127e-15,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 4,
+  "key": "sse",
+  "ours": 15.847,
+  "ref": 15.847,
+  "absDiff": 7.105427357601002e-15,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 4,
+  "key": "F",
+  "ours": 2.3980753,
+  "ref": 2.3980753,
+  "absDiff": 4.884981308350689e-15,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 4,
+  "key": "p",
+  "ours": 0.16541324,
+  "ref": 0.16541325,
+  "absDiff": 9.060457495380092e-9,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 4,
+  "key": "ng2",
+  "ours": 0.20651785,
+  "ref": 0.20651785,
+  "absDiff": 3.0531133177191805e-16,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 4,
+  "key": "gg",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "Repeated-measures ANOVA",
+  "set": 4,
+  "key": "hf",
+  "ours": 1,
+  "ref": 1,
+  "absDiff": 0,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 4,
+  "key": "pair1.t",
+  "ours": -1.548572,
+  "ref": -1.548572,
+  "absDiff": 2.220446049250313e-16,
+  "ok": true
+ },
+ {
+  "tool": "RM ANOVA Bonferroni pairwise",
+  "set": 4,
+  "key": "pair1.pAdj",
+  "ours": 0.16541325,
+  "ref": 0.16541325,
+  "absDiff": 2.2414348155308517e-11,
+  "ok": true
+ }
+]
