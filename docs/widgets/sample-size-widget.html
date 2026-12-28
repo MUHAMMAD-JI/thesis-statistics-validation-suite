@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Size Calculator Widget (Cochran &amp; Yamane) – ScholarCalc</title>
+<style>
+  :root { --navy:#12355b; --blue:#0b5cad; --line:#c9d4e2; --bg:#f6f9fc; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color:#1b1f24; background:#fff; }
+  .sc-widget { max-width: 520px; margin: 0 auto; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background:#fff; }
+  .sc-head { background: var(--navy); color:#fff; padding: 12px 16px; }
+  .sc-head h2 { margin:0; font-size: 18px; }
+  .sc-head p { margin: 3px 0 0; font-size: 13px; color:#d6e4f5; }
+  .sc-body { padding: 14px 16px; }
+  .sc-grid { display:grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; }
+  label { display:block; font-size: 13px; font-weight: 600; margin-bottom: 4px; color: var(--navy); }
+  select, input { width:100%; padding: 8px 9px; font-size: 15px; border: 1px solid var(--line); border-radius: 6px; background:#fff; }
+  .sc-full { grid-column: 1 / -1; }
+  .hint { font-weight: normal; color:#5b6673; font-size: 12px; }
+  .sc-results { margin-top: 14px; display:grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .sc-card { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  .sc-card .k { font-size: 12px; color:#4a5563; }
+  .sc-card .v { font-size: 26px; font-weight: 700; color: var(--navy); line-height: 1.2; }
+  .sc-card .f { font-size: 11.5px; color:#4a5563; margin-top: 2px; }
+  .sc-card.main { grid-column: 1 / -1; background:#eaf3e6; border-color:#b7d3a8; }
+  .sc-steps { margin-top: 12px; font-size: 12.5px; color:#2d3748; background:#fffdf5; border:1px solid #eadfb5; border-radius: 8px; padding: 8px 12px; }
+  .sc-steps div { margin: 2px 0; }
+  .sc-err { color:#b91c1c; font-size: 13px; margin-top: 8px; display:none; }
+  .sc-foot { border-top: 1px solid var(--line); padding: 9px 16px; font-size: 13px; text-align:center; background:#fafbfd; }
+  .sc-foot a { color: var(--blue); font-weight: 600; text-decoration: none; }
+  @media (max-width: 420px) { .sc-grid, .sc-results { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="sc-widget" id="sc-sample-size-widget">
+  <div class="sc-head">
+    <h2>Sample Size Calculator</h2>
+    <p>Cochran’s formula and Yamane’s formula for survey research</p>
+  </div>
+  <div class="sc-body">
+    <div class="sc-grid">
+      <div>
+        <label for="sc-cl">Confidence level</label>
+        <select id="sc-cl">
+          <option value="1.6448536269514722">90% (z = 1.645)</option>
+          <option value="1.959963984540054" selected>95% (z = 1.96)</option>
+          <option value="2.5758293035489004">99% (z = 2.576)</option>
+        </select>
+      </div>
+      <div>
+        <label for="sc-e">Margin of error (%)</label>
+        <input id="sc-e" type="number" min="0.1" max="50" step="0.1" value="5">
+      </div>
+      <div>
+        <label for="sc-p">Estimated proportion p <span class="hint">(0.5 = safest)</span></label>
+        <input id="sc-p" type="number" min="0.01" max="0.99" step="0.01" value="0.5">
+      </div>
+      <div>
+        <label for="sc-N">Population size N <span class="hint">(optional)</span></label>
+        <input id="sc-N" type="number" min="1" step="1" placeholder="Leave blank if unknown">
+      </div>
+    </div>
+    <div class="sc-err" id="sc-err"></div>
+    <div class="sc-results">
+      <div class="sc-card main">
+        <div class="k" id="sc-main-k">Recommended sample size (Cochran, large/unknown population)</div>
+        <div class="v" id="sc-main">385</div>
+      </div>
+      <div class="sc-card">
+        <div class="k">Cochran – infinite / large population (n₀)</div>
+        <div class="v" id="sc-cochran-inf">385</div>
+        <div class="f">n₀ = z² · p(1 − p) / e²</div>
+      </div>
+      <div class="sc-card">
+        <div class="k">Cochran – finite population corrected</div>
+        <div class="v" id="sc-cochran-fin">–</div>
+        <div class="f">n = n₀ / [1 + (n₀ − 1) / N]</div>
+      </div>
+      <div class="sc-card">
+        <div class="k">Yamane (1967) – finite population</div>
+        <div class="v" id="sc-yamane">–</div>
+        <div class="f">n = N / (1 + N · e²)</div>
+      </div>
+      <div class="sc-card">
+        <div class="k">Inputs used</div>
+        <div class="v" style="font-size:15px; font-weight:600" id="sc-inputs">95%, e = 5%, p = 0.5</div>
+      </div>
+    </div>
+    <div class="sc-steps" id="sc-steps"></div>
+  </div>
+  <div class="sc-foot">
+    <a href="https://scholarcalc.com/sample-size-calculator/" target="_blank" rel="noopener">Free thesis calculator by ScholarCalc</a>
+  </div>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function ceilInt(x) { return Math.ceil(x - 1e-9); }
+  // Pure functions, also exposed for automated checks.
+  function cochranInfinite(z, p, e) { return z * z * p * (1 - p) / (e * e); }
+  function cochranFinite(n0, N) { return n0 / (1 + (n0 - 1) / N); }
+  function yamane(N, e) { return N / (1 + N * e * e); }
+  window.ScholarCalcSampleSize = { cochranInfinite: cochranInfinite, cochranFinite: cochranFinite, yamane: yamane, ceilInt: ceilInt };
+
+  function calc() {
+    var z = parseFloat($('sc-cl').value);
+    var clText = $('sc-cl').options[$('sc-cl').selectedIndex].text.split(' ')[0];
+    var ePct = parseFloat($('sc-e').value);
+    var p = parseFloat($('sc-p').value);
+    var Nraw = $('sc-N').value.trim();
+    var N = Nraw === '' ? null : parseFloat(Nraw);
+    var err = $('sc-err');
+    err.style.display = 'none';
+    if (!(ePct > 0 && ePct < 100)) return showErr('Enter a margin of error between 0.1% and 50%.');
+    if (!(p > 0 && p < 1)) return showErr('Estimated proportion p must be between 0.01 and 0.99.');
+    if (N !== null && !(N >= 1 && isFinite(N))) return showErr('Population size N must be a positive number.');
+    var e = ePct / 100;
+    var n0 = cochranInfinite(z, p, e);
+    var inf = ceilInt(n0);
+    $('sc-cochran-inf').textContent = inf.toLocaleString();
+    var steps = ['Cochran n₀ = ' + z.toFixed(3) + '² × ' + p + ' × ' + (1 - p).toFixed(2) + ' / ' + e + '² = ' + n0.toFixed(2) + ' → ' + inf];
+    if (N !== null) {
+      var nf = cochranFinite(n0, N), fin = ceilInt(nf);
+      var ny = yamane(N, e), ym = ceilInt(ny);
+      $('sc-cochran-fin').textContent = fin.toLocaleString();
+      $('sc-yamane').textContent = ym.toLocaleString();
+      $('sc-main').textContent = fin.toLocaleString();
+      $('sc-main-k').textContent = 'Recommended sample size (Cochran, finite population N = ' + N.toLocaleString() + ')';
+      steps.push('Finite correction: ' + n0.toFixed(2) + ' / [1 + (' + n0.toFixed(2) + ' − 1) / ' + N + '] = ' + nf.toFixed(2) + ' → ' + fin);
+      steps.push('Yamane: ' + N + ' / (1 + ' + N + ' × ' + e + '²) = ' + ny.toFixed(2) + ' → ' + ym);
+    } else {
+      $('sc-cochran-fin').textContent = '–';
+      $('sc-yamane').textContent = '–';
+      $('sc-main').textContent = inf.toLocaleString();
+      $('sc-main-k').textContent = 'Recommended sample size (Cochran, large/unknown population)';
+      steps.push('Enter a population size N to get the finite-population Cochran and Yamane results.');
+    }
+    $('sc-inputs').textContent = clText + ', e = ' + ePct + '%, p = ' + p + (N !== null ? ', N = ' + N.toLocaleString() : '');
+    $('sc-steps').innerHTML = steps.map(function (s) { return '<div>' + s + '</div>'; }).join('');
+  }
+  function showErr(msg) { var err = $('sc-err'); err.textContent = msg; err.style.display = 'block'; }
+  ['sc-cl', 'sc-e', 'sc-p', 'sc-N'].forEach(function (id) { $(id).addEventListener('input', calc); $(id).addEventListener('change', calc); });
+  calc();
+})();
+</script>
+</body>
+</html>

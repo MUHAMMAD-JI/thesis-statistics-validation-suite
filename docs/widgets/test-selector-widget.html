@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which Statistical Test? Widget – ScholarCalc</title>
+<style>
+  :root { --navy:#12355b; --blue:#0b5cad; --line:#c9d4e2; --bg:#f6f9fc; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color:#1b1f24; background:#fff; }
+  .sc-widget { max-width: 560px; margin: 0 auto; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background:#fff; }
+  .sc-head { background: var(--navy); color:#fff; padding: 12px 16px; }
+  .sc-head h2 { margin:0; font-size: 18px; }
+  .sc-head p { margin: 3px 0 0; font-size: 13px; color:#d6e4f5; }
+  .sc-progress { display:flex; gap:6px; padding: 10px 16px 0; }
+  .sc-progress span { flex:1; height:5px; border-radius:3px; background:#e1e8f0; }
+  .sc-progress span.on { background: var(--blue); }
+  .sc-body { padding: 12px 16px 16px; }
+  .sc-q { font-size: 15.5px; font-weight: 700; color: var(--navy); margin: 4px 0 10px; }
+  .sc-step { font-size: 12px; color:#5b6673; text-transform: uppercase; letter-spacing: .04em; }
+  .sc-opts { display:grid; gap: 8px; }
+  button.opt { text-align:left; padding: 10px 12px; font-size: 14.5px; border: 1px solid var(--line); border-radius: 8px; background:#fff; cursor:pointer; color:#1b1f24; }
+  button.opt:hover, button.opt:focus { border-color: var(--blue); background: var(--bg); outline: none; }
+  button.opt small { display:block; color:#5b6673; font-size: 12px; margin-top: 2px; }
+  .sc-nav { margin-top: 12px; display:flex; gap: 10px; }
+  .sc-nav button { background:none; border:none; color: var(--blue); font-size: 13px; cursor:pointer; padding: 4px 0; }
+  .sc-result { background:#eaf3e6; border:1px solid #b7d3a8; border-radius: 8px; padding: 12px 14px; }
+  .sc-result .lbl { font-size: 12px; color:#3d5a30; text-transform: uppercase; letter-spacing: .04em; }
+  .sc-result h3 { margin: 3px 0 6px; font-size: 19px; color: var(--navy); }
+  .sc-result p { margin: 4px 0; font-size: 13.5px; }
+  .sc-result a.btn { display:inline-block; margin-top: 8px; background: var(--blue); color:#fff; padding: 8px 12px; border-radius: 6px; text-decoration:none; font-weight:600; font-size: 14px; }
+  .sc-alt { margin-top: 10px; font-size: 13px; }
+  .sc-alt a { color: var(--blue); }
+  .sc-path { font-size: 12px; color:#5b6673; margin-top: 10px; }
+  .sc-foot { border-top: 1px solid var(--line); padding: 9px 16px; font-size: 13px; text-align:center; background:#fafbfd; }
+  .sc-foot a { color: var(--blue); font-weight: 600; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="sc-widget" id="sc-test-selector-widget">
+  <div class="sc-head">
+    <h2>Which Statistical Test Should I Use?</h2>
+    <p>Answer 3 quick questions to find the right test for your thesis</p>
+  </div>
+  <div class="sc-progress" id="sc-progress"><span></span><span></span><span></span></div>
+  <div class="sc-body" id="sc-body"></div>
+  <div class="sc-foot">
+    <a href="https://scholarcalc.com/which-statistical-test/" target="_blank" rel="noopener">Powered by ScholarCalc</a>
+  </div>
+</div>
+<script>
+(function () {
+  var B = 'https://scholarcalc.com/';
+  // Decision tree: each node is a question with options; each option leads to another node or a result.
+  var R = {
+    indt:   { name: 'Independent-samples t test', url: 'independent-t-test-calculator/', why: 'Compares the means of two separate groups on a continuous, roughly normal outcome.', effect: ['Report Cohen’s d', 'cohens-d-calculator/'], alt: 'Not normal or ordinal data? Use the Mann-Whitney U test.' },
+    pairt:  { name: 'Paired-samples t test', url: 'paired-t-test-calculator/', why: 'Compares two measurements from the same people (e.g., pretest vs. posttest) when differences are roughly normal.', effect: ['Report Cohen’s d (dz)', 'cohens-d-calculator/'], alt: 'Differences not normal or ordinal data? Use the Wilcoxon signed-rank test.' },
+    anova:  { name: 'One-way ANOVA (with Tukey HSD)', url: 'one-way-anova-calculator/', why: 'Compares the means of three or more independent groups; Tukey HSD shows which groups differ.', effect: ['Report eta squared (η²)', 'one-way-anova-calculator/'], alt: 'Not normal or ordinal data? Use the Kruskal-Wallis test.' },
+    welch:  { name: 'One-way ANOVA or Welch’s ANOVA', url: 'one-way-anova-calculator/', why: 'Compares three or more independent groups. If variances are unequal (normal data), Welch’s ANOVA with Games-Howell is safer than classic ANOVA.', effect: ['Report eta squared (η²)', 'one-way-anova-calculator/'], alt: 'Not normal? Use the Kruskal-Wallis test.' },
+    rmanova:{ name: 'Repeated measures ANOVA', url: 'repeated-measures-anova-calculator/', why: 'Compares three or more measurements from the same people (e.g., three time points).', alt: 'Not normal or ordinal data? Use the Friedman test.' },
+    mwu: { name: 'Mann-Whitney U test', url: 'mann-whitney-u-test-calculator/', why: 'Non-parametric alternative to the independent t test for ordinal or non-normal data; compares the rank distributions of two independent groups.', alt: 'If the data are normal, use the independent-samples t test instead.' },
+    wilc: { name: 'Wilcoxon signed-rank test', url: 'wilcoxon-signed-rank-test-calculator/', why: 'Non-parametric alternative to the paired t test for ordinal or non-normal paired data.', alt: 'If the differences are normal, use the paired-samples t test instead.' },
+    kw: { name: 'Kruskal-Wallis test', url: 'kruskal-wallis-test-calculator/', why: 'Non-parametric alternative to one-way ANOVA for ordinal or non-normal data across three or more independent groups.', alt: 'If the data are normal, use one-way ANOVA with Tukey HSD.' },
+    fried: { name: 'Friedman test', url: 'which-statistical-test/', cta: 'See the Friedman test in the Which Statistical Test? guide', why: 'Non-parametric alternative to repeated measures ANOVA for ordinal or non-normal repeated-measures data.', alt: 'If the data are normal, use repeated measures ANOVA.' },
+    pear:   { name: 'Pearson correlation', url: 'pearson-correlation-calculator/', why: 'Measures the strength and direction of a linear relationship between two continuous, roughly normal variables.' },
+    spear:  { name: 'Spearman correlation', url: 'spearman-correlation-calculator/', why: 'Rank-based correlation for ordinal, ranked, skewed or monotonic (not necessarily linear) relationships.' },
+    linreg: { name: 'Linear regression', url: 'linear-regression-calculator/', why: 'Predicts a continuous outcome from one or more predictors and shows how much variance is explained (R²).' },
+    chi:    { name: 'Chi-square test of independence', url: 'chi-square-calculator/', why: 'Tests whether two categorical variables are associated, using a contingency table of counts.' },
+    alpha:  { name: 'Cronbach’s alpha', url: 'cronbach-alpha-calculator/', why: 'Measures internal consistency reliability of a multi-item questionnaire scale (rule of thumb: α ≥ .70).' },
+    kappa:  { name: 'Cohen’s kappa', url: 'cohens-kappa-calculator/', why: 'Measures agreement between two raters on categorical ratings, corrected for chance.' },
+    ss:     { name: 'Sample size calculator (Cochran & Yamane)', url: 'sample-size-calculator/', why: 'Estimates the survey sample size needed for a chosen confidence level and margin of error.' },
+    power:  { name: 'Power analysis', url: 'power-analysis-calculator/', why: 'Finds the sample size needed to detect an expected effect size with a chosen power (usually .80) at α = .05.' }
+  };
+  var normalOpts = function (yes, no) { return [
+    { t: 'Yes, roughly normal (parametric)', next: yes },
+    { t: 'No / ordinal / clearly skewed (non-parametric)', next: no }
+  ]; };
+  var TREE = {
+    start: { q: 'What is the main goal of your analysis?', o: [
+      { t: 'Compare groups or conditions', s: 'e.g., do men and women differ?', next: 'cmp_n' },
+      { t: 'Find a relationship or predict an outcome', s: 'e.g., is study time related to grades?', next: 'rel_type' },
+      { t: 'Plan my study: sample size or power', next: 'plan' },
+      { t: 'Check reliability or agreement', next: 'rel_kind' }
+    ]},
+    // Compare groups
+    cmp_n: { q: 'Which comparison describes your study?', o: [
+      { t: 'Two independent groups', s: 'different people in each group', next: 'cmp2_ind' },
+      { t: 'Two paired measurements', s: 'same people measured twice (e.g., pre/post)', next: 'cmp2_pair' },
+      { t: 'Three or more independent groups', s: 'different people in each group', next: 'cmp3_ind' },
+      { t: 'Three or more repeated measurements', s: 'same people measured 3+ times', next: 'cmp3_rep' }
+    ]},
+    cmp2_ind:  { q: 'Is the outcome continuous and roughly normally distributed?', o: normalOpts('indt', 'mwu') },
+    cmp2_pair: { q: 'Are the difference scores roughly normally distributed?', o: normalOpts('pairt', 'wilc') },
+    cmp3_ind:  { q: 'Is the outcome continuous and roughly normally distributed?', o: normalOpts('anova', 'kw') },
+    cmp3_rep:  { q: 'Is the outcome continuous and roughly normally distributed?', o: normalOpts('rmanova', 'fried') },
+    // Relationships
+    rel_type: { q: 'What type of variables do you have?', o: [
+      { t: 'Two continuous variables (correlation)', next: 'rel_corr' },
+      { t: 'Predict a continuous outcome (regression)', next: 'rel_reg' },
+      { t: 'Two categorical variables', next: 'chi_q' }
+    ]},
+    rel_corr: { q: 'Are both variables continuous and roughly normal, with a linear relationship?', o: [
+      { t: 'Yes', next: 'pear' },
+      { t: 'No: ordinal, skewed, or monotonic', next: 'spear' }
+    ]},
+    rel_reg: { q: 'How many predictors do you want to use?', o: [
+      { t: 'One predictor (simple linear regression)', next: 'linreg' },
+      { t: 'Two or more predictors (multiple linear regression)', next: 'linreg' }
+    ]},
+    chi_q: { q: 'What do you want to know about the two categorical variables?', o: [
+      { t: 'Whether they are associated (independence)', next: 'chi' },
+      { t: 'Whether observed counts match expected proportions', s: 'goodness of fit', next: 'chi' }
+    ]},
+    kappa_q: { q: 'How many rating categories are there?', o: [
+      { t: 'Two categories (e.g., yes/no)', next: 'kappa' },
+      { t: 'Three or more categories', next: 'kappa' }
+    ]},
+    // Planning
+    plan: { q: 'What do you need to work out?', o: [
+      { t: 'Survey sample size from a population', s: 'Cochran or Yamane formula', next: 'plan_pop' },
+      { t: 'Sample size for a hypothesis test (power analysis)', next: 'plan_test' }
+    ]},
+    plan_pop: { q: 'Do you know the population size N?', o: [
+      { t: 'Yes, finite population', s: 'use Yamane or finite-corrected Cochran', next: 'ss' },
+      { t: 'No, large or unknown population', s: 'use Cochran for infinite population', next: 'ss' }
+    ]},
+    plan_test: { q: 'Which test are you planning to run?', o: [
+      { t: 't test (independent or paired)', next: 'power' },
+      { t: 'ANOVA', next: 'power' },
+      { t: 'Correlation or regression', next: 'power' }
+    ]},
+    // Reliability
+    rel_kind: { q: 'What do you want to check?', o: [
+      { t: 'Internal consistency of questionnaire items', next: 'rel_items' },
+      { t: 'Agreement between two raters', next: 'kappa_q' }
+    ]},
+    rel_items: { q: 'What type of items are in the scale?', o: [
+      { t: 'Likert-type or continuous items', next: 'alpha' },
+      { t: 'Dichotomous items (yes/no, 0/1)', s: 'Cronbach’s alpha is equivalent to KR-20', next: 'alpha' }
+    ]}
+  };
+
+  var body = document.getElementById('sc-body');
+  var prog = document.getElementById('sc-progress').children;
+  var stack = [];
+  var current = 'start';
+  var pathLabels = [];
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  function render() {
+    var step = stack.length;
+    for (var i = 0; i < 3; i++) prog[i].className = i <= Math.min(step, 2) ? 'on' : '';
+    var res = (typeof current === 'object' && current) ? current : R[current];
+    if (res) { renderResult(res); return; }
+    var node = TREE[current];
+    if (!node) { restart(); return; }
+    var html = '<div class="sc-step">Question ' + (step + 1) + ' of 3</div><div class="sc-q">' + esc(node.q) + '</div><div class="sc-opts">';
+    node.o.forEach(function (o, idx) {
+      html += '<button type="button" class="opt" data-i="' + idx + '">' + esc(o.t) + (o.s ? '<small>' + esc(o.s) + '</small>' : '') + '</button>';
+    });
+    html += '</div>';
+    if (stack.length) html += '<div class="sc-nav"><button type="button" id="sc-back">← Back</button><button type="button" id="sc-restart">Start over</button></div>';
+    body.innerHTML = html;
+    Array.prototype.forEach.call(body.querySelectorAll('button.opt'), function (b) {
+      b.addEventListener('click', function () {
+        var o = node.o[parseInt(b.getAttribute('data-i'), 10)];
+        stack.push(current); pathLabels.push(o.t);
+        current = o.next; render();
+      });
+    });
+    var back = document.getElementById('sc-back'); if (back) back.addEventListener('click', goBack);
+    var rs = document.getElementById('sc-restart'); if (rs) rs.addEventListener('click', restart);
+  }
+  function renderResult(res) {
+    for (var i = 0; i < 3; i++) prog[i].className = 'on';
+    var html = '<div class="sc-result"><div class="lbl">Recommended test</div><h3>' + esc(res.name) + '</h3><p>' + esc(res.why) + '</p>' +
+      '<a class="btn" href="' + B + res.url + '" target="_blank" rel="noopener">'+ (res.cta ? esc(res.cta) : 'Open the ' + esc(res.name.replace(/ \(.*\)/, '').replace(/ calculator$/, '')) + ' calculator') + ' →</a></div>';
+    if (res.effect) html += '<div class="sc-alt">' + esc(res.effect[0]) + ': <a href="' + B + res.effect[1] + '" target="_blank" rel="noopener">scholarcalc.com/' + res.effect[1] + '</a></div>';
+    if (res.alt) html += '<div class="sc-alt">' + esc(res.alt) + '</div>';
+    html += '<div class="sc-alt">See all options: <a href="' + B + 'which-statistical-test/" target="_blank" rel="noopener">Which Statistical Test? guide on ScholarCalc</a></div>';
+    html += '<div class="sc-path">Your answers: ' + pathLabels.map(esc).join(' › ') + '</div>';
+    html += '<div class="sc-nav"><button type="button" id="sc-back">← Back</button><button type="button" id="sc-restart">Start over</button></div>';
+    body.innerHTML = html;
+    document.getElementById('sc-back').addEventListener('click', goBack);
+    document.getElementById('sc-restart').addEventListener('click', restart);
+  }
+  function goBack() { if (stack.length) { current = stack.pop(); pathLabels.pop(); render(); } }
+  function restart() { stack = []; pathLabels = []; current = 'start'; render(); }
+  window.ScholarCalcTestSelector = { tree: TREE, results: R };
+  render();
+})();
+</script>
+</body>
+</html>
