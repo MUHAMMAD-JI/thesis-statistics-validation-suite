@@ -6,6 +6,40 @@ The reference values were produced in Python with **scipy**, **statsmodels**, **
 
 > These are synthetic test datasets generated with fixed random seeds (`numpy` seeds 42 and 13). They contain no real participant data.
 
+## Free widgets and APA 7 cheat sheet (new in v1.1.0)
+
+Live on GitHub Pages: **[Thesis Statistics Formulas & APA 7 Quick Reference](https://muhammad-ji.github.io/thesis-statistics-validation-suite/)**
+
+| Resource | Live link | What it is |
+|---|---|---|
+| Sample Size Calculator widget | [widgets/sample-size-widget.html](https://muhammad-ji.github.io/thesis-statistics-validation-suite/widgets/sample-size-widget.html) | Embeddable Cochran (infinite and finite population) and Yamane sample size calculator with worked steps |
+| Which Statistical Test? selector widget | [widgets/test-selector-widget.html](https://muhammad-ji.github.io/thesis-statistics-validation-suite/widgets/test-selector-widget.html) | Embeddable decision tree that recommends a statistical test and links to the matching calculator |
+| APA 7 Statistical Reporting Cheat Sheet | [ScholarCalc_APA7_Statistical_Reporting_Cheat_Sheet.pdf](https://muhammad-ji.github.io/thesis-statistics-validation-suite/ScholarCalc_APA7_Statistical_Reporting_Cheat_Sheet.pdf) | Free, printable 2-page PDF: APA 7 reporting templates, worked example sentences and quick formatting rules |
+
+Both widgets are self-contained (no external scripts, cookies or tracking). Librarians, supervisors and instructors may embed them; please keep the "Powered by ScholarCalc" credit line.
+
+**Embed the Sample Size Calculator:**
+
+~~~html
+<iframe src="https://muhammad-ji.github.io/thesis-statistics-validation-suite/widgets/sample-size-widget.html"
+        title="Sample Size Calculator (Cochran & Yamane) by ScholarCalc"
+        width="100%" height="760" style="border:0; max-width:600px;"
+        loading="lazy"></iframe>
+<p style="font-size:13px;">Sample size calculator by <a href="https://scholarcalc.com/sample-size-calculator/">ScholarCalc</a></p>
+~~~
+
+**Embed the Statistical Test Selector:**
+
+~~~html
+<iframe src="https://muhammad-ji.github.io/thesis-statistics-validation-suite/widgets/test-selector-widget.html"
+        title="Which Statistical Test Should I Use? by ScholarCalc"
+        width="100%" height="720" style="border:0; max-width:600px;"
+        loading="lazy"></iframe>
+<p style="font-size:13px;">Statistical test selector by <a href="https://scholarcalc.com/which-statistical-test/">ScholarCalc</a></p>
+~~~
+
+Related ScholarCalc pages: [ScholarCalc home](https://scholarcalc.com) · [sample size calculators](https://scholarcalc.com/calculators/sample-size/) · [which statistical test](https://scholarcalc.com/which-statistical-test/) · [methodology and accuracy](https://scholarcalc.com/methodology-accuracy/).
+
 ## Why this exists
 
 Students often paste data into an online calculator and copy the p value into Chapter 4 without knowing whether the tool uses the same conventions as SPSS or Python (for example, Levene's test centred on the mean, tie-corrected rank tests, or the second-order approximation for Mauchly's test). This repository makes those checks reproducible: you can run them yourself, or reuse the datasets and reference outputs to test any other calculator, spreadsheet or script.
@@ -23,6 +57,8 @@ Students often paste data into an online calculator and copy the p value into Ch
 | `src/sc-core.js` | The statistics engine used by the ScholarCalc calculators (runs in browser and Node) |
 | `vendor/jstat.min.js` | jStat 1.9.6 (MIT), used for distribution functions |
 | `docs/` | Formula and APA 7 quick-reference sheet (also published on GitHub Pages) |
+| `docs/widgets/` | Embeddable Sample Size Calculator and Statistical Test Selector widgets (GitHub Pages) |
+| `docs/ScholarCalc_APA7_Statistical_Reporting_Cheat_Sheet.pdf` | Printable 2-page APA 7 statistical reporting cheat sheet |
 
 ## Run the validation
 
