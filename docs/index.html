@@ -26,6 +26,14 @@ td.num,th.num{text-align:right}
 a{color:var(--accent)}
 .muted{color:var(--muted);font-size:.92rem}
 footer{max-width:960px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font-size:.9rem}
+.embed{background:#f6f8fa;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:.84rem;overflow-x:auto;white-space:pre}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fbfcfe}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.btn{display:inline-block;background:var(--accent);color:#fff !important;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 4px 0}
+.btn.alt{background:#fff;color:var(--accent) !important;border:1px solid var(--accent)}
+iframe.preview{width:100%;border:1px solid var(--line);border-radius:8px;background:#fff}
+@media (max-width:760px){.cards{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -35,10 +43,47 @@ footer{max-width:960px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font
 </div></header>
 <main>
 <nav>
-<a href="#reliability">Reliability</a><a href="#sample-size">Sample size</a><a href="#ttests">t tests</a><a href="#anova">ANOVA</a><a href="#correlation">Correlation</a><a href="#effect">Effect sizes</a><a href="#chisq">Chi-square</a><a href="#apa">APA 7 templates</a><a href="#validation">Validation</a><a href="#choose">Choosing a test</a>
+<a href="#widgets">Free widgets &amp; cheat sheet</a><a href="#reliability">Reliability</a><a href="#sample-size">Sample size</a><a href="#ttests">t tests</a><a href="#anova">ANOVA</a><a href="#correlation">Correlation</a><a href="#effect">Effect sizes</a><a href="#chisq">Chi-square</a><a href="#apa">APA 7 templates</a><a href="#validation">Validation</a><a href="#choose">Choosing a test</a>
 </nav>
 
 <p>This sheet accompanies the open <a href="https://github.com/MUHAMMAD-JI/thesis-statistics-validation-suite">thesis statistics validation suite</a>, which checks calculator output against Python scipy, statsmodels and pingouin. Free browser calculators for every formula below are available at <a href="https://scholarcalc.com">ScholarCalc</a>; the validation method is described on the <a href="https://scholarcalc.com/methodology-accuracy/">methodology and accuracy page</a>.</p>
+
+<section id="widgets">
+<h2>Free embeddable thesis widgets &amp; APA 7 cheat sheet</h2>
+<p>Two free, interactive widgets that librarians, thesis supervisors and course instructors can embed on their own pages with a single <code>&lt;iframe&gt;</code>. They are self-contained (no external scripts, no cookies, no tracking). Please keep the small "Powered by ScholarCalc" credit line when embedding.</p>
+<p>
+<a class="btn" href="ScholarCalc_APA7_Statistical_Reporting_Cheat_Sheet.pdf" download>Download the APA 7 Statistical Reporting Cheat Sheet (PDF, 2 pages)</a>
+<a class="btn alt" href="widgets/sample-size-widget.html">Open the Sample Size Calculator widget</a>
+<a class="btn alt" href="widgets/test-selector-widget.html">Open the Statistical Test Selector widget</a>
+</p>
+<div class="cards">
+<div class="card">
+<h3>Sample Size Calculator (Cochran &amp; Yamane)</h3>
+<p>Cochran sample size for a proportion (infinite and finite population) and Yamane's formula, with the worked steps shown. Full version: <a href="https://scholarcalc.com/calculators/sample-size/">ScholarCalc sample size calculators</a>.</p>
+<iframe class="preview" src="widgets/sample-size-widget.html" title="Sample Size Calculator widget by ScholarCalc" height="760" loading="lazy"></iframe>
+<p><strong>Embed code:</strong></p>
+<pre class="embed">&lt;iframe src="https://muhammad-ji.github.io/thesis-statistics-validation-suite/widgets/sample-size-widget.html"
+        title="Sample Size Calculator (Cochran &amp;amp; Yamane) by ScholarCalc"
+        width="100%" height="760" style="border:0; max-width:600px;"
+        loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p style="font-size:13px;"&gt;Sample size calculator by &lt;a href="https://scholarcalc.com/sample-size-calculator/"&gt;ScholarCalc&lt;/a&gt;&lt;/p&gt;</pre>
+</div>
+<div class="card">
+<h3>Which Statistical Test? Selector</h3>
+<p>A short decision tree that recommends a test (t tests, ANOVA, chi-square, correlation, regression, Mann-Whitney U, Wilcoxon, Kruskal-Wallis, Friedman and more) and links to the matching calculator. Full guide: <a href="https://scholarcalc.com/which-statistical-test/">Which statistical test should I use?</a></p>
+<iframe class="preview" src="widgets/test-selector-widget.html" title="Which Statistical Test selector widget by ScholarCalc" height="720" loading="lazy"></iframe>
+<p><strong>Embed code:</strong></p>
+<pre class="embed">&lt;iframe src="https://muhammad-ji.github.io/thesis-statistics-validation-suite/widgets/test-selector-widget.html"
+        title="Which Statistical Test Should I Use? by ScholarCalc"
+        width="100%" height="720" style="border:0; max-width:600px;"
+        loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p style="font-size:13px;"&gt;Statistical test selector by &lt;a href="https://scholarcalc.com/which-statistical-test/"&gt;ScholarCalc&lt;/a&gt;&lt;/p&gt;</pre>
+</div>
+</div>
+<h3>APA 7 Statistical Reporting Cheat Sheet</h3>
+<p>A free, printable 2-page PDF with APA 7 reporting templates and worked example sentences for t tests, ANOVA, correlation, chi-square, regression, reliability, sample size, effect size and power analysis, plus quick rules for p values, italics and leading zeros. Librarians, supervisors and faculty may print, link to or share it with students: <a href="ScholarCalc_APA7_Statistical_Reporting_Cheat_Sheet.pdf">ScholarCalc_APA7_Statistical_Reporting_Cheat_Sheet.pdf</a>.</p>
+<p>All widgets and calculators come from <a href="https://scholarcalc.com">ScholarCalc</a>, free thesis statistics calculators. How their results were checked against Python scipy, statsmodels and pingouin is documented on the <a href="https://scholarcalc.com/methodology-accuracy/">methodology and accuracy page</a>.</p>
+</section>
 
 <section id="reliability">
 <h2>Cronbach's alpha (internal consistency)</h2>
