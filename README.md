@@ -223,6 +223,8 @@ If you are not sure which analysis fits your research question, the [which stati
 - Data and documentation (`data/`, `tests/ref.json`, `docs/`, this README): CC BY 4.0.
 - jStat (`vendor/jstat.min.js`) is © its authors and distributed under the MIT License.
 
+Note: files in data/, docs/, tests/ref.json and README.md are additionally offered under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## Citation
 
 ScholarCalc. (2026). *Thesis statistics validation suite: 375 benchmark checks against Python scipy, statsmodels and pingouin* [Data set and software]. https://scholarcalc.com/methodology-accuracy/
